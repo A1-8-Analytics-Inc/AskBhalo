@@ -1,0 +1,16 @@
+asset:
+  slug: energy_ontario_demand_forecast_dayahead_hourly
+  name: Demand Forecasts — Day-Ahead
+  product: energy.ontario.electricity_demand
+  measurement_type: FORECAST
+  grain: forecast report/version × target market hour
+  physical_table: cur_forecast_observations
+  status: published
+  lifecycle: ACTIVE
+  in_current_contract: true
+  required_semantics:
+    forecast_horizon: target_interval_start minus CreatedAt
+    forecast_issue_timestamp: required
+    target_timestamp: required
+    measure: IESO Total Load (not Ontario Demand)
+  notes: Multiple publisher file versions are preserved. Not an ACTUAL.

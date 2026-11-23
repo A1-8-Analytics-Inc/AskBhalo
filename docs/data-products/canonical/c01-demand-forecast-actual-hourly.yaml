@@ -1,0 +1,20 @@
+canonical_product: demand_forecast_actual_hourly
+code: C01
+grain: forecast vintage × delivery hour joined to delivery hour actuals
+native_grains: [FORECAST_VINTAGE, HOURLY, 5_MINUTE]
+commercial_exposed: false
+physical_assets:
+  - slug: demand_forecast_hourly_vintage
+    physical_table: cur_demand_forecast_hourly_vintage
+    grain: forecast vintage × delivery hour × forecast metric
+    vintage_in_business_key: true
+    lifecycle: ACTIVE
+  - slug: demand_actual_hourly
+    physical_table: cur_demand_actual_hourly
+    grain: delivery hour
+    vintage_in_business_key: false
+    lifecycle: ACTIVE
+notes: >
+  Adequacy3 XML paths are VERIFIED (Increment 03.3). Peak Demand after lead day 10 is EXPECTED_PARTIAL.
+  RT Ontario Demand MarketQuantity is VERIFIED.
+  Machine-readable field list is data_platform/metadata/increment032/contracts.py.

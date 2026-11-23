@@ -1,0 +1,582 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dataroot xmlns:od="urn:schemas-microsoft-com:officedata">
+<ED_x0020_2142_x0020_System_x0020_Reliability_x0020_Indicators>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>PowerStream Inc.</Historical_Company_Name>
+<Year>2016</Year>
+<Cause_of_Interruption>Loss of Supply</Cause_of_Interruption>
+<Average_Number_of_Customers_Served>364769</Average_Number_of_Customers_Served>
+<Number_of_Interruptions_from_Major_Events>5</Number_of_Interruptions_from_Major_Events>
+<Number_of_Customer_Interruptions_from_Major_Events>20384</Number_of_Customer_Interruptions_from_Major_Events>
+<Number_of_Customer-Hours_of_Interruptions_from_Major_Events>286159.1</Number_of_Customer-Hours_of_Interruptions_from_Major_Events>
+<SAIFI_from_Major_Events>0.056</SAIFI_from_Major_Events>
+<SAIDI_from_Major_Events>0.784</SAIDI_from_Major_Events>
+<Number_of_Interruptions_from_Non-Major_Events>17</Number_of_Interruptions_from_Non-Major_Events>
+<Number_of_Customer_Interruptions_from_Non-Major_Events>10319</Number_of_Customer_Interruptions_from_Non-Major_Events>
+<Number_of_Customer-Hours_of_Interruptions_from_Non-Major_Events>9331.62</Number_of_Customer-Hours_of_Interruptions_from_Non-Major_Events>
+<SAIFI_from_Non-Major_Events>0.028</SAIFI_from_Non-Major_Events>
+<SAIDI_from_Non-Major_Events>0.026</SAIDI_from_Non-Major_Events>
+<Total_Number_of_Interruptions>22</Total_Number_of_Interruptions>
+<Total_Number_of_Customer_Interruptions>30703</Total_Number_of_Customer_Interruptions>
+<Total_Number_of_Customer-Hours_of_Interruptions>295490.7</Total_Number_of_Customer-Hours_of_Interruptions>
+<Total_SAIFI>0.084</Total_SAIFI>
+<Total_SAIDI>0.81</Total_SAIDI>
+</ED_x0020_2142_x0020_System_x0020_Reliability_x0020_Indicators>
+<ED_x0020_2142_x0020_System_x0020_Reliability_x0020_Indicators>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>PowerStream Inc.</Historical_Company_Name>
+<Year>2016</Year>
+<Cause_of_Interruption>Tree Contacts</Cause_of_Interruption>
+<Average_Number_of_Customers_Served>364769</Average_Number_of_Customers_Served>
+<Number_of_Interruptions_from_Major_Events>0</Number_of_Interruptions_from_Major_Events>
+<Number_of_Customer_Interruptions_from_Major_Events>0</Number_of_Customer_Interruptions_from_Major_Events>
+<Number_of_Customer-Hours_of_Interruptions_from_Major_Events>0</Number_of_Customer-Hours_of_Interruptions_from_Major_Events>
+<SAIFI_from_Major_Events>0</SAIFI_from_Major_Events>
+<SAIDI_from_Major_Events>0</SAIDI_from_Major_Events>
+<Number_of_Interruptions_from_Non-Major_Events>71</Number_of_Interruptions_from_Non-Major_Events>
+<Number_of_Customer_Interruptions_from_Non-Major_Events>36884</Number_of_Customer_Interruptions_from_Non-Major_Events>
+<Number_of_Customer-Hours_of_Interruptions_from_Non-Major_Events>43595.1</Number_of_Customer-Hours_of_Interruptions_from_Non-Major_Events>
+<SAIFI_from_Non-Major_Events>0.101</SAIFI_from_Non-Major_Events>
+<SAIDI_from_Non-Major_Events>0.12</SAIDI_from_Non-Major_Events>
+<Total_Number_of_Interruptions>71</Total_Number_of_Interruptions>
+<Total_Number_of_Customer_Interruptions>36884</Total_Number_of_Customer_Interruptions>
+<Total_Number_of_Customer-Hours_of_Interruptions>43595.1</Total_Number_of_Customer-Hours_of_Interruptions>
+<Total_SAIFI>0.101</Total_SAIFI>
+<Total_SAIDI>0.12</Total_SAIDI>
+</ED_x0020_2142_x0020_System_x0020_Reliability_x0020_Indicators>
+<ED_x0020_2142_x0020_System_x0020_Reliability_x0020_Indicators>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>PowerStream Inc.</Historical_Company_Name>
+<Year>2016</Year>
+<Cause_of_Interruption>Lightning</Cause_of_Interruption>
+<Average_Number_of_Customers_Served>364769</Average_Number_of_Customers_Served>
+<Number_of_Interruptions_from_Major_Events>0</Number_of_Interruptions_from_Major_Events>
+<Number_of_Customer_Interruptions_from_Major_Events>0</Number_of_Customer_Interruptions_from_Major_Events>
+<Number_of_Customer-Hours_of_Interruptions_from_Major_Events>0</Number_of_Customer-Hours_of_Interruptions_from_Major_Events>
+<SAIFI_from_Major_Events>0</SAIFI_from_Major_Events>
+<SAIDI_from_Major_Events>0</SAIDI_from_Major_Events>
+<Number_of_Interruptions_from_Non-Major_Events>9</Number_of_Interruptions_from_Non-Major_Events>
+<Number_of_Customer_Interruptions_from_Non-Major_Events>10265</Number_of_Customer_Interruptions_from_Non-Major_Events>
+<Number_of_Customer-Hours_of_Interruptions_from_Non-Major_Events>5104.3</Number_of_Customer-Hours_of_Interruptions_from_Non-Major_Events>
+<SAIFI_from_Non-Major_Events>0.028</SAIFI_from_Non-Major_Events>
+<SAIDI_from_Non-Major_Events>0.014</SAIDI_from_Non-Major_Events>
+<Total_Number_of_Interruptions>9</Total_Number_of_Interruptions>
+<Total_Number_of_Customer_Interruptions>10265</Total_Number_of_Customer_Interruptions>
+<Total_Number_of_Customer-Hours_of_Interruptions>5104.3</Total_Number_of_Customer-Hours_of_Interruptions>
+<Total_SAIFI>0.028</Total_SAIFI>
+<Total_SAIDI>0.014</Total_SAIDI>
+</ED_x0020_2142_x0020_System_x0020_Reliability_x0020_Indicators>
+<ED_x0020_2142_x0020_System_x0020_Reliability_x0020_Indicators>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>PowerStream Inc.</Historical_Company_Name>
+<Year>2016</Year>
+<Cause_of_Interruption>Defective Equipment</Cause_of_Interruption>
+<Average_Number_of_Customers_Served>364769</Average_Number_of_Customers_Served>
+<Number_of_Interruptions_from_Major_Events>4</Number_of_Interruptions_from_Major_Events>
+<Number_of_Customer_Interruptions_from_Major_Events>36569</Number_of_Customer_Interruptions_from_Major_Events>
+<Number_of_Customer-Hours_of_Interruptions_from_Major_Events>72712.08</Number_of_Customer-Hours_of_Interruptions_from_Major_Events>
+<SAIFI_from_Major_Events>0.1</SAIFI_from_Major_Events>
+<SAIDI_from_Major_Events>0.199</SAIDI_from_Major_Events>
+<Number_of_Interruptions_from_Non-Major_Events>442</Number_of_Interruptions_from_Non-Major_Events>
+<Number_of_Customer_Interruptions_from_Non-Major_Events>147932</Number_of_Customer_Interruptions_from_Non-Major_Events>
+<Number_of_Customer-Hours_of_Interruptions_from_Non-Major_Events>150777.7</Number_of_Customer-Hours_of_Interruptions_from_Non-Major_Events>
+<SAIFI_from_Non-Major_Events>0.406</SAIFI_from_Non-Major_Events>
+<SAIDI_from_Non-Major_Events>0.413</SAIDI_from_Non-Major_Events>
+<Total_Number_of_Interruptions>446</Total_Number_of_Interruptions>
+<Total_Number_of_Customer_Interruptions>184501</Total_Number_of_Customer_Interruptions>
+<Total_Number_of_Customer-Hours_of_Interruptions>223489.8</Total_Number_of_Customer-Hours_of_Interruptions>
+<Total_SAIFI>0.506</Total_SAIFI>
+<Total_SAIDI>0.613</Total_SAIDI>
+</ED_x0020_2142_x0020_System_x0020_Reliability_x0020_Indicators>
+<ED_x0020_2142_x0020_System_x0020_Reliability_x0020_Indicators>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>PowerStream Inc.</Historical_Company_Name>
+<Year>2016</Year>
+<Cause_of_Interruption>Adverse Weather</Cause_of_Interruption>
+<Average_Number_of_Customers_Served>364769</Average_Number_of_Customers_Served>
+<Number_of_Interruptions_from_Major_Events>55</Number_of_Interruptions_from_Major_Events>
+<Number_of_Customer_Interruptions_from_Major_Events>107557</Number_of_Customer_Interruptions_from_Major_Events>
+<Number_of_Customer-Hours_of_Interruptions_from_Major_Events>311479.9</Number_of_Customer-Hours_of_Interruptions_from_Major_Events>
+<SAIFI_from_Major_Events>0.295</SAIFI_from_Major_Events>
+<SAIDI_from_Major_Events>0.854</SAIDI_from_Major_Events>
+<Number_of_Interruptions_from_Non-Major_Events>37</Number_of_Interruptions_from_Non-Major_Events>
+<Number_of_Customer_Interruptions_from_Non-Major_Events>14058</Number_of_Customer_Interruptions_from_Non-Major_Events>
+<Number_of_Customer-Hours_of_Interruptions_from_Non-Major_Events>2678.1</Number_of_Customer-Hours_of_Interruptions_from_Non-Major_Events>
+<SAIFI_from_Non-Major_Events>0.039</SAIFI_from_Non-Major_Events>
+<SAIDI_from_Non-Major_Events>0.007</SAIDI_from_Non-Major_Events>
+<Total_Number_of_Interruptions>92</Total_Number_of_Interruptions>
+<Total_Number_of_Customer_Interruptions>121615</Total_Number_of_Customer_Interruptions>
+<Total_Number_of_Customer-Hours_of_Interruptions>314158</Total_Number_of_Customer-Hours_of_Interruptions>
+<Total_SAIFI>0.333</Total_SAIFI>
+<Total_SAIDI>0.861</Total_SAIDI>
+</ED_x0020_2142_x0020_System_x0020_Reliability_x0020_Indicators>
+<ED_x0020_2142_x0020_System_x0020_Reliability_x0020_Indicators>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>PowerStream Inc.</Historical_Company_Name>
+<Year>2016</Year>
+<Cause_of_Interruption>Adverse Environment</Cause_of_Interruption>
+<Average_Number_of_Customers_Served>364769</Average_Number_of_Customers_Served>
+<Number_of_Interruptions_from_Major_Events>2</Number_of_Interruptions_from_Major_Events>
+<Number_of_Customer_Interruptions_from_Major_Events>91</Number_of_Customer_Interruptions_from_Major_Events>
+<Number_of_Customer-Hours_of_Interruptions_from_Major_Events>1192</Number_of_Customer-Hours_of_Interruptions_from_Major_Events>
+<SAIFI_from_Major_Events>0</SAIFI_from_Major_Events>
+<SAIDI_from_Major_Events>0.003</SAIDI_from_Major_Events>
+<Number_of_Interruptions_from_Non-Major_Events>14</Number_of_Interruptions_from_Non-Major_Events>
+<Number_of_Customer_Interruptions_from_Non-Major_Events>12973</Number_of_Customer_Interruptions_from_Non-Major_Events>
+<Number_of_Customer-Hours_of_Interruptions_from_Non-Major_Events>9095.1</Number_of_Customer-Hours_of_Interruptions_from_Non-Major_Events>
+<SAIFI_from_Non-Major_Events>0.036</SAIFI_from_Non-Major_Events>
+<SAIDI_from_Non-Major_Events>0.025</SAIDI_from_Non-Major_Events>
+<Total_Number_of_Interruptions>16</Total_Number_of_Interruptions>
+<Total_Number_of_Customer_Interruptions>13064</Total_Number_of_Customer_Interruptions>
+<Total_Number_of_Customer-Hours_of_Interruptions>10287.1</Total_Number_of_Customer-Hours_of_Interruptions>
+<Total_SAIFI>0.036</Total_SAIFI>
+<Total_SAIDI>0.028</Total_SAIDI>
+</ED_x0020_2142_x0020_System_x0020_Reliability_x0020_Indicators>
+<ED_x0020_2142_x0020_System_x0020_Reliability_x0020_Indicators>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>PowerStream Inc.</Historical_Company_Name>
+<Year>2016</Year>
+<Cause_of_Interruption>Human Element</Cause_of_Interruption>
+<Average_Number_of_Customers_Served>364769</Average_Number_of_Customers_Served>
+<Number_of_Interruptions_from_Major_Events>0</Number_of_Interruptions_from_Major_Events>
+<Number_of_Customer_Interruptions_from_Major_Events>0</Number_of_Customer_Interruptions_from_Major_Events>
+<Number_of_Customer-Hours_of_Interruptions_from_Major_Events>0</Number_of_Customer-Hours_of_Interruptions_from_Major_Events>
+<SAIFI_from_Major_Events>0</SAIFI_from_Major_Events>
+<SAIDI_from_Major_Events>0</SAIDI_from_Major_Events>
+<Number_of_Interruptions_from_Non-Major_Events>29</Number_of_Interruptions_from_Non-Major_Events>
+<Number_of_Customer_Interruptions_from_Non-Major_Events>7509</Number_of_Customer_Interruptions_from_Non-Major_Events>
+<Number_of_Customer-Hours_of_Interruptions_from_Non-Major_Events>6875.2</Number_of_Customer-Hours_of_Interruptions_from_Non-Major_Events>
+<SAIFI_from_Non-Major_Events>0.021</SAIFI_from_Non-Major_Events>
+<SAIDI_from_Non-Major_Events>0.019</SAIDI_from_Non-Major_Events>
+<Total_Number_of_Interruptions>29</Total_Number_of_Interruptions>
+<Total_Number_of_Customer_Interruptions>7509</Total_Number_of_Customer_Interruptions>
+<Total_Number_of_Customer-Hours_of_Interruptions>6875.2</Total_Number_of_Customer-Hours_of_Interruptions>
+<Total_SAIFI>0.021</Total_SAIFI>
+<Total_SAIDI>0.019</Total_SAIDI>
+</ED_x0020_2142_x0020_System_x0020_Reliability_x0020_Indicators>
+<ED_x0020_2142_x0020_System_x0020_Reliability_x0020_Indicators>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>PowerStream Inc.</Historical_Company_Name>
+<Year>2016</Year>
+<Cause_of_Interruption>Foreign Interference</Cause_of_Interruption>
+<Average_Number_of_Customers_Served>364769</Average_Number_of_Customers_Served>
+<Number_of_Interruptions_from_Major_Events>2</Number_of_Interruptions_from_Major_Events>
+<Number_of_Customer_Interruptions_from_Major_Events>18</Number_of_Customer_Interruptions_from_Major_Events>
+<Number_of_Customer-Hours_of_Interruptions_from_Major_Events>49.52</Number_of_Customer-Hours_of_Interruptions_from_Major_Events>
+<SAIFI_from_Major_Events>0</SAIFI_from_Major_Events>
+<SAIDI_from_Major_Events>0</SAIDI_from_Major_Events>
+<Number_of_Interruptions_from_Non-Major_Events>367</Number_of_Interruptions_from_Non-Major_Events>
+<Number_of_Customer_Interruptions_from_Non-Major_Events>68051</Number_of_Customer_Interruptions_from_Non-Major_Events>
+<Number_of_Customer-Hours_of_Interruptions_from_Non-Major_Events>55771.28</Number_of_Customer-Hours_of_Interruptions_from_Non-Major_Events>
+<SAIFI_from_Non-Major_Events>0.187</SAIFI_from_Non-Major_Events>
+<SAIDI_from_Non-Major_Events>0.153</SAIDI_from_Non-Major_Events>
+<Total_Number_of_Interruptions>369</Total_Number_of_Interruptions>
+<Total_Number_of_Customer_Interruptions>68069</Total_Number_of_Customer_Interruptions>
+<Total_Number_of_Customer-Hours_of_Interruptions>55820.8</Total_Number_of_Customer-Hours_of_Interruptions>
+<Total_SAIFI>0.187</Total_SAIFI>
+<Total_SAIDI>0.153</Total_SAIDI>
+</ED_x0020_2142_x0020_System_x0020_Reliability_x0020_Indicators>
+<ED_x0020_2142_x0020_System_x0020_Reliability_x0020_Indicators>
+<Current_Company_Name>Algoma Power Inc.</Current_Company_Name>
+<Historical_Company_Name>Algoma Power Inc.</Historical_Company_Name>
+<Year>2015</Year>
+<Cause_of_Interruption>Unknown/Other</Cause_of_Interruption>
+<Average_Number_of_Customers_Served>11663</Average_Number_of_Customers_Served>
+<Number_of_Interruptions_from_Major_Events>0</Number_of_Interruptions_from_Major_Events>
+<Number_of_Customer_Interruptions_from_Major_Events>0</Number_of_Customer_Interruptions_from_Major_Events>
+<Number_of_Customer-Hours_of_Interruptions_from_Major_Events>0</Number_of_Customer-Hours_of_Interruptions_from_Major_Events>
+<SAIFI_from_Major_Events>0</SAIFI_from_Major_Events>
+<SAIDI_from_Major_Events>0</SAIDI_from_Major_Events>
+<Number_of_Interruptions_from_Non-Major_Events>39</Number_of_Interruptions_from_Non-Major_Events>
+<Number_of_Customer_Interruptions_from_Non-Major_Events>10715</Number_of_Customer_Interruptions_from_Non-Major_Events>
+<Number_of_Customer-Hours_of_Interruptions_from_Non-Major_Events>9076.65</Number_of_Customer-Hours_of_Interruptions_from_Non-Major_Events>
+<SAIFI_from_Non-Major_Events>0.919</SAIFI_from_Non-Major_Events>
+<SAIDI_from_Non-Major_Events>0.778</SAIDI_from_Non-Major_Events>
+<Total_Number_of_Interruptions>39</Total_Number_of_Interruptions>
+<Total_Number_of_Customer_Interruptions>10715</Total_Number_of_Customer_Interruptions>
+<Total_Number_of_Customer-Hours_of_Interruptions>9076.65</Total_Number_of_Customer-Hours_of_Interruptions>
+<Total_SAIFI>0.919</Total_SAIFI>
+<Total_SAIDI>0.778</Total_SAIDI>
+</ED_x0020_2142_x0020_System_x0020_Reliability_x0020_Indicators>
+<ED_x0020_2142_x0020_System_x0020_Reliability_x0020_Indicators>
+<Current_Company_Name>Algoma Power Inc.</Current_Company_Name>
+<Historical_Company_Name>Algoma Power Inc.</Historical_Company_Name>
+<Year>2015</Year>
+<Cause_of_Interruption>Scheduled Outage</Cause_of_Interruption>
+<Average_Number_of_Customers_Served>11663</Average_Number_of_Customers_Served>
+<Number_of_Interruptions_from_Major_Events>0</Number_of_Interruptions_from_Major_Events>
+<Number_of_Customer_Interruptions_from_Major_Events>0</Number_of_Customer_Interruptions_from_Major_Events>
+<Number_of_Customer-Hours_of_Interruptions_from_Major_Events>0</Number_of_Customer-Hours_of_Interruptions_from_Major_Events>
+<SAIFI_from_Major_Events>0</SAIFI_from_Major_Events>
+<SAIDI_from_Major_Events>0</SAIDI_from_Major_Events>
+<Number_of_Interruptions_from_Non-Major_Events>130</Number_of_Interruptions_from_Non-Major_Events>
+<Number_of_Customer_Interruptions_from_Non-Major_Events>11101</Number_of_Customer_Interruptions_from_Non-Major_Events>
+<Number_of_Customer-Hours_of_Interruptions_from_Non-Major_Events>48251.99</Number_of_Customer-Hours_of_Interruptions_from_Non-Major_Events>
+<SAIFI_from_Non-Major_Events>0.952</SAIFI_from_Non-Major_Events>
+<SAIDI_from_Non-Major_Events>4.137</SAIDI_from_Non-Major_Events>
+<Total_Number_of_Interruptions>130</Total_Number_of_Interruptions>
+<Total_Number_of_Customer_Interruptions>11101</Total_Number_of_Customer_Interruptions>
+<Total_Number_of_Customer-Hours_of_Interruptions>48251.99</Total_Number_of_Customer-Hours_of_Interruptions>
+<Total_SAIFI>0.952</Total_SAIFI>
+<Total_SAIDI>4.137</Total_SAIDI>
+</ED_x0020_2142_x0020_System_x0020_Reliability_x0020_Indicators>
+<ED_x0020_2142_x0020_System_x0020_Reliability_x0020_Indicators>
+<Current_Company_Name>Algoma Power Inc.</Current_Company_Name>
+<Historical_Company_Name>Algoma Power Inc.</Historical_Company_Name>
+<Year>2015</Year>
+<Cause_of_Interruption>Loss of Supply</Cause_of_Interruption>
+<Average_Number_of_Customers_Served>11663</Average_Number_of_Customers_Served>
+<Number_of_Interruptions_from_Major_Events>0</Number_of_Interruptions_from_Major_Events>
+<Number_of_Customer_Interruptions_from_Major_Events>0</Number_of_Customer_Interruptions_from_Major_Events>
+<Number_of_Customer-Hours_of_Interruptions_from_Major_Events>0</Number_of_Customer-Hours_of_Interruptions_from_Major_Events>
+<SAIFI_from_Major_Events>0</SAIFI_from_Major_Events>
+<SAIDI_from_Major_Events>0</SAIDI_from_Major_Events>
+<Number_of_Interruptions_from_Non-Major_Events>27</Number_of_Interruptions_from_Non-Major_Events>
+<Number_of_Customer_Interruptions_from_Non-Major_Events>31679</Number_of_Customer_Interruptions_from_Non-Major_Events>
+<Number_of_Customer-Hours_of_Interruptions_from_Non-Major_Events>25993.72</Number_of_Customer-Hours_of_Interruptions_from_Non-Major_Events>
+<SAIFI_from_Non-Major_Events>2.716</SAIFI_from_Non-Major_Events>
+<SAIDI_from_Non-Major_Events>2.229</SAIDI_from_Non-Major_Events>
+<Total_Number_of_Interruptions>27</Total_Number_of_Interruptions>
+<Total_Number_of_Customer_Interruptions>31679</Total_Number_of_Customer_Interruptions>
+<Total_Number_of_Customer-Hours_of_Interruptions>25993.72</Total_Number_of_Customer-Hours_of_Interruptions>
+<Total_SAIFI>2.716</Total_SAIFI>
+<Total_SAIDI>2.229</Total_SAIDI>
+</ED_x0020_2142_x0020_System_x0020_Reliability_x0020_Indicators>
+<ED_x0020_2142_x0020_System_x0020_Reliability_x0020_Indicators>
+<Current_Company_Name>Algoma Power Inc.</Current_Company_Name>
+<Historical_Company_Name>Algoma Power Inc.</Historical_Company_Name>
+<Year>2015</Year>
+<Cause_of_Interruption>Tree Contacts</Cause_of_Interruption>
+<Average_Number_of_Customers_Served>11663</Average_Number_of_Customers_Served>
+<Number_of_Interruptions_from_Major_Events>80</Number_of_Interruptions_from_Major_Events>
+<Number_of_Customer_Interruptions_from_Major_Events>8452</Number_of_Customer_Interruptions_from_Major_Events>
+<Number_of_Customer-Hours_of_Interruptions_from_Major_Events>94869.1</Number_of_Customer-Hours_of_Interruptions_from_Major_Events>
+<SAIFI_from_Major_Events>0.725</SAIFI_from_Major_Events>
+<SAIDI_from_Major_Events>8.134</SAIDI_from_Major_Events>
+<Number_of_Interruptions_from_Non-Major_Events>125</Number_of_Interruptions_from_Non-Major_Events>
+<Number_of_Customer_Interruptions_from_Non-Major_Events>11973</Number_of_Customer_Interruptions_from_Non-Major_Events>
+<Number_of_Customer-Hours_of_Interruptions_from_Non-Major_Events>28576.7</Number_of_Customer-Hours_of_Interruptions_from_Non-Major_Events>
+<SAIFI_from_Non-Major_Events>1.026</SAIFI_from_Non-Major_Events>
+<SAIDI_from_Non-Major_Events>2.45</SAIDI_from_Non-Major_Events>
+<Total_Number_of_Interruptions>205</Total_Number_of_Interruptions>
+<Total_Number_of_Customer_Interruptions>20425</Total_Number_of_Customer_Interruptions>
+<Total_Number_of_Customer-Hours_of_Interruptions>123445.8</Total_Number_of_Customer-Hours_of_Interruptions>
+<Total_SAIFI>1.75</Total_SAIFI>
+<Total_SAIDI>10.583</Total_SAIDI>
+</ED_x0020_2142_x0020_System_x0020_Reliability_x0020_Indicators>
+<ED_x0020_2142_x0020_System_x0020_Reliability_x0020_Indicators>
+<Current_Company_Name>Algoma Power Inc.</Current_Company_Name>
+<Historical_Company_Name>Algoma Power Inc.</Historical_Company_Name>
+<Year>2015</Year>
+<Cause_of_Interruption>Lightning</Cause_of_Interruption>
+<Average_Number_of_Customers_Served>11663</Average_Number_of_Customers_Served>
+<Number_of_Interruptions_from_Major_Events>0</Number_of_Interruptions_from_Major_Events>
+<Number_of_Customer_Interruptions_from_Major_Events>0</Number_of_Customer_Interruptions_from_Major_Events>
+<Number_of_Customer-Hours_of_Interruptions_from_Major_Events>0</Number_of_Customer-Hours_of_Interruptions_from_Major_Events>
+<SAIFI_from_Major_Events>0</SAIFI_from_Major_Events>
+<SAIDI_from_Major_Events>0</SAIDI_from_Major_Events>
+<Number_of_Interruptions_from_Non-Major_Events>29</Number_of_Interruptions_from_Non-Major_Events>
+<Number_of_Customer_Interruptions_from_Non-Major_Events>435</Number_of_Customer_Interruptions_from_Non-Major_Events>
+<Number_of_Customer-Hours_of_Interruptions_from_Non-Major_Events>690.97</Number_of_Customer-Hours_of_Interruptions_from_Non-Major_Events>
+<SAIFI_from_Non-Major_Events>0.037</SAIFI_from_Non-Major_Events>
+<SAIDI_from_Non-Major_Events>0.059</SAIDI_from_Non-Major_Events>
+<Total_Number_of_Interruptions>29</Total_Number_of_Interruptions>
+<Total_Number_of_Customer_Interruptions>435</Total_Number_of_Customer_Interruptions>
+<Total_Number_of_Customer-Hours_of_Interruptions>690.97</Total_Number_of_Customer-Hours_of_Interruptions>
+<Total_SAIFI>0.037</Total_SAIFI>
+<Total_SAIDI>0.059</Total_SAIDI>
+</ED_x0020_2142_x0020_System_x0020_Reliability_x0020_Indicators>
+<ED_x0020_2142_x0020_System_x0020_Reliability_x0020_Indicators>
+<Current_Company_Name>Algoma Power Inc.</Current_Company_Name>
+<Historical_Company_Name>Algoma Power Inc.</Historical_Company_Name>
+<Year>2015</Year>
+<Cause_of_Interruption>Defective Equipment</Cause_of_Interruption>
+<Average_Number_of_Customers_Served>11663</Average_Number_of_Customers_Served>
+<Number_of_Interruptions_from_Major_Events>0</Number_of_Interruptions_from_Major_Events>
+<Number_of_Customer_Interruptions_from_Major_Events>0</Number_of_Customer_Interruptions_from_Major_Events>
+<Number_of_Customer-Hours_of_Interruptions_from_Major_Events>0</Number_of_Customer-Hours_of_Interruptions_from_Major_Events>
+<SAIFI_from_Major_Events>0</SAIFI_from_Major_Events>
+<SAIDI_from_Major_Events>0</SAIDI_from_Major_Events>
+<Number_of_Interruptions_from_Non-Major_Events>114</Number_of_Interruptions_from_Non-Major_Events>
+<Number_of_Customer_Interruptions_from_Non-Major_Events>6565</Number_of_Customer_Interruptions_from_Non-Major_Events>
+<Number_of_Customer-Hours_of_Interruptions_from_Non-Major_Events>11041.6</Number_of_Customer-Hours_of_Interruptions_from_Non-Major_Events>
+<SAIFI_from_Non-Major_Events>0.563</SAIFI_from_Non-Major_Events>
+<SAIDI_from_Non-Major_Events>0.947</SAIDI_from_Non-Major_Events>
+<Total_Number_of_Interruptions>114</Total_Number_of_Interruptions>
+<Total_Number_of_Customer_Interruptions>6565</Total_Number_of_Customer_Interruptions>
+<Total_Number_of_Customer-Hours_of_Interruptions>11041.6</Total_Number_of_Customer-Hours_of_Interruptions>
+<Total_SAIFI>0.563</Total_SAIFI>
+<Total_SAIDI>0.947</Total_SAIDI>
+</ED_x0020_2142_x0020_System_x0020_Reliability_x0020_Indicators>
+<ED_x0020_2142_x0020_System_x0020_Reliability_x0020_Indicators>
+<Current_Company_Name>Algoma Power Inc.</Current_Company_Name>
+<Historical_Company_Name>Algoma Power Inc.</Historical_Company_Name>
+<Year>2015</Year>
+<Cause_of_Interruption>Adverse Weather</Cause_of_Interruption>
+<Average_Number_of_Customers_Served>11663</Average_Number_of_Customers_Served>
+<Number_of_Interruptions_from_Major_Events>0</Number_of_Interruptions_from_Major_Events>
+<Number_of_Customer_Interruptions_from_Major_Events>0</Number_of_Customer_Interruptions_from_Major_Events>
+<Number_of_Customer-Hours_of_Interruptions_from_Major_Events>0</Number_of_Customer-Hours_of_Interruptions_from_Major_Events>
+<SAIFI_from_Major_Events>0</SAIFI_from_Major_Events>
+<SAIDI_from_Major_Events>0</SAIDI_from_Major_Events>
+<Number_of_Interruptions_from_Non-Major_Events>7</Number_of_Interruptions_from_Non-Major_Events>
+<Number_of_Customer_Interruptions_from_Non-Major_Events>400</Number_of_Customer_Interruptions_from_Non-Major_Events>
+<Number_of_Customer-Hours_of_Interruptions_from_Non-Major_Events>1045.65</Number_of_Customer-Hours_of_Interruptions_from_Non-Major_Events>
+<SAIFI_from_Non-Major_Events>0.034</SAIFI_from_Non-Major_Events>
+<SAIDI_from_Non-Major_Events>0.09</SAIDI_from_Non-Major_Events>
+<Total_Number_of_Interruptions>7</Total_Number_of_Interruptions>
+<Total_Number_of_Customer_Interruptions>400</Total_Number_of_Customer_Interruptions>
+<Total_Number_of_Customer-Hours_of_Interruptions>1045.65</Total_Number_of_Customer-Hours_of_Interruptions>
+<Total_SAIFI>0.034</Total_SAIFI>
+<Total_SAIDI>0.09</Total_SAIDI>
+</ED_x0020_2142_x0020_System_x0020_Reliability_x0020_Indicators>
+<ED_x0020_2142_x0020_System_x0020_Reliability_x0020_Indicators>
+<Current_Company_Name>Algoma Power Inc.</Current_Company_Name>
+<Historical_Company_Name>Algoma Power Inc.</Historical_Company_Name>
+<Year>2015</Year>
+<Cause_of_Interruption>Adverse Environment</Cause_of_Interruption>
+<Average_Number_of_Customers_Served>11663</Average_Number_of_Customers_Served>
+<Number_of_Interruptions_from_Major_Events>0</Number_of_Interruptions_from_Major_Events>
+<Number_of_Customer_Interruptions_from_Major_Events>0</Number_of_Customer_Interruptions_from_Major_Events>
+<Number_of_Customer-Hours_of_Interruptions_from_Major_Events>0</Number_of_Customer-Hours_of_Interruptions_from_Major_Events>
+<SAIFI_from_Major_Events>0</SAIFI_from_Major_Events>
+<SAIDI_from_Major_Events>0</SAIDI_from_Major_Events>
+<Number_of_Interruptions_from_Non-Major_Events>2</Number_of_Interruptions_from_Non-Major_Events>
+<Number_of_Customer_Interruptions_from_Non-Major_Events>4</Number_of_Customer_Interruptions_from_Non-Major_Events>
+<Number_of_Customer-Hours_of_Interruptions_from_Non-Major_Events>2.73</Number_of_Customer-Hours_of_Interruptions_from_Non-Major_Events>
+<SAIFI_from_Non-Major_Events>0</SAIFI_from_Non-Major_Events>
+<SAIDI_from_Non-Major_Events>0</SAIDI_from_Non-Major_Events>
+<Total_Number_of_Interruptions>2</Total_Number_of_Interruptions>
+<Total_Number_of_Customer_Interruptions>4</Total_Number_of_Customer_Interruptions>
+<Total_Number_of_Customer-Hours_of_Interruptions>2.73</Total_Number_of_Customer-Hours_of_Interruptions>
+<Total_SAIFI>0</Total_SAIFI>
+<Total_SAIDI>0</Total_SAIDI>
+</ED_x0020_2142_x0020_System_x0020_Reliability_x0020_Indicators>
+<ED_x0020_2142_x0020_System_x0020_Reliability_x0020_Indicators>
+<Current_Company_Name>Algoma Power Inc.</Current_Company_Name>
+<Historical_Company_Name>Algoma Power Inc.</Historical_Company_Name>
+<Year>2015</Year>
+<Cause_of_Interruption>Human Element</Cause_of_Interruption>
+<Average_Number_of_Customers_Served>11663</Average_Number_of_Customers_Served>
+<Number_of_Interruptions_from_Major_Events>0</Number_of_Interruptions_from_Major_Events>
+<Number_of_Customer_Interruptions_from_Major_Events>0</Number_of_Customer_Interruptions_from_Major_Events>
+<Number_of_Customer-Hours_of_Interruptions_from_Major_Events>0</Number_of_Customer-Hours_of_Interruptions_from_Major_Events>
+<SAIFI_from_Major_Events>0</SAIFI_from_Major_Events>
+<SAIDI_from_Major_Events>0</SAIDI_from_Major_Events>
+<Number_of_Interruptions_from_Non-Major_Events>3</Number_of_Interruptions_from_Non-Major_Events>
+<Number_of_Customer_Interruptions_from_Non-Major_Events>286</Number_of_Customer_Interruptions_from_Non-Major_Events>
+<Number_of_Customer-Hours_of_Interruptions_from_Non-Major_Events>381.8</Number_of_Customer-Hours_of_Interruptions_from_Non-Major_Events>
+<SAIFI_from_Non-Major_Events>0.025</SAIFI_from_Non-Major_Events>
+<SAIDI_from_Non-Major_Events>0.033</SAIDI_from_Non-Major_Events>
+<Total_Number_of_Interruptions>3</Total_Number_of_Interruptions>
+<Total_Number_of_Customer_Interruptions>286</Total_Number_of_Customer_Interruptions>
+<Total_Number_of_Customer-Hours_of_Interruptions>381.8</Total_Number_of_Customer-Hours_of_Interruptions>
+<Total_SAIFI>0.025</Total_SAIFI>
+<Total_SAIDI>0.033</Total_SAIDI>
+</ED_x0020_2142_x0020_System_x0020_Reliability_x0020_Indicators>
+<ED_x0020_2142_x0020_System_x0020_Reliability_x0020_Indicators>
+<Current_Company_Name>Algoma Power Inc.</Current_Company_Name>
+<Historical_Company_Name>Algoma Power Inc.</Historical_Company_Name>
+<Year>2015</Year>
+<Cause_of_Interruption>Foreign Interference</Cause_of_Interruption>
+<Average_Number_of_Customers_Served>11663</Average_Number_of_Customers_Served>
+<Number_of_Interruptions_from_Major_Events>1</Number_of_Interruptions_from_Major_Events>
+<Number_of_Customer_Interruptions_from_Major_Events>3</Number_of_Customer_Interruptions_from_Major_Events>
+<Number_of_Customer-Hours_of_Interruptions_from_Major_Events>48.58</Number_of_Customer-Hours_of_Interruptions_from_Major_Events>
+<SAIFI_from_Major_Events>0</SAIFI_from_Major_Events>
+<SAIDI_from_Major_Events>0.004</SAIDI_from_Major_Events>
+<Number_of_Interruptions_from_Non-Major_Events>122</Number_of_Interruptions_from_Non-Major_Events>
+<Number_of_Customer_Interruptions_from_Non-Major_Events>1413</Number_of_Customer_Interruptions_from_Non-Major_Events>
+<Number_of_Customer-Hours_of_Interruptions_from_Non-Major_Events>3594.15</Number_of_Customer-Hours_of_Interruptions_from_Non-Major_Events>
+<SAIFI_from_Non-Major_Events>0.121</SAIFI_from_Non-Major_Events>
+<SAIDI_from_Non-Major_Events>0.308</SAIDI_from_Non-Major_Events>
+<Total_Number_of_Interruptions>123</Total_Number_of_Interruptions>
+<Total_Number_of_Customer_Interruptions>1416</Total_Number_of_Customer_Interruptions>
+<Total_Number_of_Customer-Hours_of_Interruptions>3642.73</Total_Number_of_Customer-Hours_of_Interruptions>
+<Total_SAIFI>0.121</Total_SAIFI>
+<Total_SAIDI>0.312</Total_SAIDI>
+</ED_x0020_2142_x0020_System_x0020_Reliability_x0020_Indicators>
+<ED_x0020_2142_x0020_System_x0020_Reliability_x0020_Indicators>
+<Current_Company_Name>Algoma Power Inc.</Current_Company_Name>
+<Historical_Company_Name>Algoma Power Inc.</Historical_Company_Name>
+<Year>2016</Year>
+<Cause_of_Interruption>Unknown/Other</Cause_of_Interruption>
+<Average_Number_of_Customers_Served>11693</Average_Number_of_Customers_Served>
+<Number_of_Interruptions_from_Major_Events>0</Number_of_Interruptions_from_Major_Events>
+<Number_of_Customer_Interruptions_from_Major_Events>0</Number_of_Customer_Interruptions_from_Major_Events>
+<Number_of_Customer-Hours_of_Interruptions_from_Major_Events>0</Number_of_Customer-Hours_of_Interruptions_from_Major_Events>
+<SAIFI_from_Major_Events>0</SAIFI_from_Major_Events>
+<SAIDI_from_Major_Events>0</SAIDI_from_Major_Events>
+<Number_of_Interruptions_from_Non-Major_Events>76</Number_of_Interruptions_from_Non-Major_Events>
+<Number_of_Customer_Interruptions_from_Non-Major_Events>2839</Number_of_Customer_Interruptions_from_Non-Major_Events>
+<Number_of_Customer-Hours_of_Interruptions_from_Non-Major_Events>4910.88</Number_of_Customer-Hours_of_Interruptions_from_Non-Major_Events>
+<SAIFI_from_Non-Major_Events>0.243</SAIFI_from_Non-Major_Events>
+<SAIDI_from_Non-Major_Events>0.42</SAIDI_from_Non-Major_Events>
+<Total_Number_of_Interruptions>76</Total_Number_of_Interruptions>
+<Total_Number_of_Customer_Interruptions>2839</Total_Number_of_Customer_Interruptions>
+<Total_Number_of_Customer-Hours_of_Interruptions>4910.88</Total_Number_of_Customer-Hours_of_Interruptions>
+<Total_SAIFI>0.243</Total_SAIFI>
+<Total_SAIDI>0.42</Total_SAIDI>
+</ED_x0020_2142_x0020_System_x0020_Reliability_x0020_Indicators>
+<ED_x0020_2142_x0020_System_x0020_Reliability_x0020_Indicators>
+<Current_Company_Name>Algoma Power Inc.</Current_Company_Name>
+<Historical_Company_Name>Algoma Power Inc.</Historical_Company_Name>
+<Year>2016</Year>
+<Cause_of_Interruption>Scheduled Outage</Cause_of_Interruption>
+<Average_Number_of_Customers_Served>11693</Average_Number_of_Customers_Served>
+<Number_of_Interruptions_from_Major_Events>0</Number_of_Interruptions_from_Major_Events>
+<Number_of_Customer_Interruptions_from_Major_Events>0</Number_of_Customer_Interruptions_from_Major_Events>
+<Number_of_Customer-Hours_of_Interruptions_from_Major_Events>0</Number_of_Customer-Hours_of_Interruptions_from_Major_Events>
+<SAIFI_from_Major_Events>0</SAIFI_from_Major_Events>
+<SAIDI_from_Major_Events>0</SAIDI_from_Major_Events>
+<Number_of_Interruptions_from_Non-Major_Events>121</Number_of_Interruptions_from_Non-Major_Events>
+<Number_of_Customer_Interruptions_from_Non-Major_Events>5715</Number_of_Customer_Interruptions_from_Non-Major_Events>
+<Number_of_Customer-Hours_of_Interruptions_from_Non-Major_Events>17252.11</Number_of_Customer-Hours_of_Interruptions_from_Non-Major_Events>
+<SAIFI_from_Non-Major_Events>0.489</SAIFI_from_Non-Major_Events>
+<SAIDI_from_Non-Major_Events>1.475</SAIDI_from_Non-Major_Events>
+<Total_Number_of_Interruptions>121</Total_Number_of_Interruptions>
+<Total_Number_of_Customer_Interruptions>5715</Total_Number_of_Customer_Interruptions>
+<Total_Number_of_Customer-Hours_of_Interruptions>17252.11</Total_Number_of_Customer-Hours_of_Interruptions>
+<Total_SAIFI>0.489</Total_SAIFI>
+<Total_SAIDI>1.475</Total_SAIDI>
+</ED_x0020_2142_x0020_System_x0020_Reliability_x0020_Indicators>
+<ED_x0020_2142_x0020_System_x0020_Reliability_x0020_Indicators>
+<Current_Company_Name>Algoma Power Inc.</Current_Company_Name>
+<Historical_Company_Name>Algoma Power Inc.</Historical_Company_Name>
+<Year>2016</Year>
+<Cause_of_Interruption>Loss of Supply</Cause_of_Interruption>
+<Average_Number_of_Customers_Served>11693</Average_Number_of_Customers_Served>
+<Number_of_Interruptions_from_Major_Events>0</Number_of_Interruptions_from_Major_Events>
+<Number_of_Customer_Interruptions_from_Major_Events>0</Number_of_Customer_Interruptions_from_Major_Events>
+<Number_of_Customer-Hours_of_Interruptions_from_Major_Events>0</Number_of_Customer-Hours_of_Interruptions_from_Major_Events>
+<SAIFI_from_Major_Events>0</SAIFI_from_Major_Events>
+<SAIDI_from_Major_Events>0</SAIDI_from_Major_Events>
+<Number_of_Interruptions_from_Non-Major_Events>13</Number_of_Interruptions_from_Non-Major_Events>
+<Number_of_Customer_Interruptions_from_Non-Major_Events>14968</Number_of_Customer_Interruptions_from_Non-Major_Events>
+<Number_of_Customer-Hours_of_Interruptions_from_Non-Major_Events>8827.37</Number_of_Customer-Hours_of_Interruptions_from_Non-Major_Events>
+<SAIFI_from_Non-Major_Events>1.28</SAIFI_from_Non-Major_Events>
+<SAIDI_from_Non-Major_Events>0.755</SAIDI_from_Non-Major_Events>
+<Total_Number_of_Interruptions>13</Total_Number_of_Interruptions>
+<Total_Number_of_Customer_Interruptions>14968</Total_Number_of_Customer_Interruptions>
+<Total_Number_of_Customer-Hours_of_Interruptions>8827.37</Total_Number_of_Customer-Hours_of_Interruptions>
+<Total_SAIFI>1.28</Total_SAIFI>
+<Total_SAIDI>0.755</Total_SAIDI>
+</ED_x0020_2142_x0020_System_x0020_Reliability_x0020_Indicators>
+<ED_x0020_2142_x0020_System_x0020_Reliability_x0020_Indicators>
+<Current_Company_Name>Algoma Power Inc.</Current_Company_Name>
+<Historical_Company_Name>Algoma Power Inc.</Historical_Company_Name>
+<Year>2016</Year>
+<Cause_of_Interruption>Tree Contacts</Cause_of_Interruption>
+<Average_Number_of_Customers_Served>11693</Average_Number_of_Customers_Served>
+<Number_of_Interruptions_from_Major_Events>0</Number_of_Interruptions_from_Major_Events>
+<Number_of_Customer_Interruptions_from_Major_Events>0</Number_of_Customer_Interruptions_from_Major_Events>
+<Number_of_Customer-Hours_of_Interruptions_from_Major_Events>0</Number_of_Customer-Hours_of_Interruptions_from_Major_Events>
+<SAIFI_from_Major_Events>0</SAIFI_from_Major_Events>
+<SAIDI_from_Major_Events>0</SAIDI_from_Major_Events>
+<Number_of_Interruptions_from_Non-Major_Events>196</Number_of_Interruptions_from_Non-Major_Events>
+<Number_of_Customer_Interruptions_from_Non-Major_Events>12186</Number_of_Customer_Interruptions_from_Non-Major_Events>
+<Number_of_Customer-Hours_of_Interruptions_from_Non-Major_Events>22816.86</Number_of_Customer-Hours_of_Interruptions_from_Non-Major_Events>
+<SAIFI_from_Non-Major_Events>1.042</SAIFI_from_Non-Major_Events>
+<SAIDI_from_Non-Major_Events>1.951</SAIDI_from_Non-Major_Events>
+<Total_Number_of_Interruptions>196</Total_Number_of_Interruptions>
+<Total_Number_of_Customer_Interruptions>12186</Total_Number_of_Customer_Interruptions>
+<Total_Number_of_Customer-Hours_of_Interruptions>22816.86</Total_Number_of_Customer-Hours_of_Interruptions>
+<Total_SAIFI>1.042</Total_SAIFI>
+<Total_SAIDI>1.951</Total_SAIDI>
+</ED_x0020_2142_x0020_System_x0020_Reliability_x0020_Indicators>
+<ED_x0020_2142_x0020_System_x0020_Reliability_x0020_Indicators>
+<Current_Company_Name>Algoma Power Inc.</Current_Company_Name>
+<Historical_Company_Name>Algoma Power Inc.</Historical_Company_Name>
+<Year>2016</Year>
+<Cause_of_Interruption>Lightning</Cause_of_Interruption>
+<Average_Number_of_Customers_Served>11693</Average_Number_of_Customers_Served>
+<Number_of_Interruptions_from_Major_Events>0</Number_of_Interruptions_from_Major_Events>
+<Number_of_Customer_Interruptions_from_Major_Events>0</Number_of_Customer_Interruptions_from_Major_Events>
+<Number_of_Customer-Hours_of_Interruptions_from_Major_Events>0</Number_of_Customer-Hours_of_Interruptions_from_Major_Events>
+<SAIFI_from_Major_Events>0</SAIFI_from_Major_Events>
+<SAIDI_from_Major_Events>0</SAIDI_from_Major_Events>
+<Number_of_Interruptions_from_Non-Major_Events>28</Number_of_Interruptions_from_Non-Major_Events>
+<Number_of_Customer_Interruptions_from_Non-Major_Events>477</Number_of_Customer_Interruptions_from_Non-Major_Events>
+<Number_of_Customer-Hours_of_Interruptions_from_Non-Major_Events>564.17</Number_of_Customer-Hours_of_Interruptions_from_Non-Major_Events>
+<SAIFI_from_Non-Major_Events>0.041</SAIFI_from_Non-Major_Events>
+<SAIDI_from_Non-Major_Events>0.048</SAIDI_from_Non-Major_Events>
+<Total_Number_of_Interruptions>28</Total_Number_of_Interruptions>
+<Total_Number_of_Customer_Interruptions>477</Total_Number_of_Customer_Interruptions>
+<Total_Number_of_Customer-Hours_of_Interruptions>564.17</Total_Number_of_Customer-Hours_of_Interruptions>
+<Total_SAIFI>0.041</Total_SAIFI>
+<Total_SAIDI>0.048</Total_SAIDI>
+</ED_x0020_2142_x0020_System_x0020_Reliability_x0020_Indicators>
+<ED_x0020_2142_x0020_System_x0020_Reliability_x0020_Indicators>
+<Current_Company_Name>Algoma Power Inc.</Current_Company_Name>
+<Historical_Company_Name>Algoma Power Inc.</Historical_Company_Name>
+<Year>2016</Year>
+<Cause_of_Interruption>Defective Equipment</Cause_of_Interruption>
+<Average_Number_of_Customers_Served>11693</Average_Number_of_Customers_Served>
+<Number_of_Interruptions_from_Major_Events>0</Number_of_Interruptions_from_Major_Events>
+<Number_of_Customer_Interruptions_from_Major_Events>0</Number_of_Customer_Interruptions_from_Major_Events>
+<Number_of_Customer-Hours_of_Interruptions_from_Major_Events>0</Number_of_Customer-Hours_of_Interruptions_from_Major_Events>
+<SAIFI_from_Major_Events>0</SAIFI_from_Major_Events>
+<SAIDI_from_Major_Events>0</SAIDI_from_Major_Events>
+<Number_of_Interruptions_from_Non-Major_Events>112</Number_of_Interruptions_from_Non-Major_Events>
+<Number_of_Customer_Interruptions_from_Non-Major_Events>4057</Number_of_Customer_Interruptions_from_Non-Major_Events>
+<Number_of_Customer-Hours_of_Interruptions_from_Non-Major_Events>7317.23</Number_of_Customer-Hours_of_Interruptions_from_Non-Major_Events>
+<SAIFI_from_Non-Major_Events>0.347</SAIFI_from_Non-Major_Events>
+<SAIDI_from_Non-Major_Events>0.626</SAIDI_from_Non-Major_Events>
+<Total_Number_of_Interruptions>112</Total_Number_of_Interruptions>
+<Total_Number_of_Customer_Interruptions>4057</Total_Number_of_Customer_Interruptions>
+<Total_Number_of_Customer-Hours_of_Interruptions>7317.23</Total_Number_of_Customer-Hours_of_Interruptions>
+<Total_SAIFI>0.347</Total_SAIFI>
+<Total_SAIDI>0.626</Total_SAIDI>
+</ED_x0020_2142_x0020_System_x0020_Reliability_x0020_Indicators>
+<ED_x0020_2142_x0020_System_x0020_Reliability_x0020_Indicators>
+<Current_Company_Name>Algoma Power Inc.</Current_Company_Name>
+<Historical_Company_Name>Algoma Power Inc.</Historical_Company_Name>
+<Year>2016</Year>
+<Cause_of_Interruption>Adverse Weather</Cause_of_Interruption>
+<Average_Number_of_Customers_Served>11693</Average_Number_of_Customers_Served>
+<Number_of_Interruptions_from_Major_Events>0</Number_of_Interruptions_from_Major_Events>
+<Number_of_Customer_Interruptions_from_Major_Events>0</Number_of_Customer_Interruptions_from_Major_Events>
+<Number_of_Customer-Hours_of_Interruptions_from_Major_Events>0</Number_of_Customer-Hours_of_Interruptions_from_Major_Events>
+<SAIFI_from_Major_Events>0</SAIFI_from_Major_Events>
+<SAIDI_from_Major_Events>0</SAIDI_from_Major_Events>
+<Number_of_Interruptions_from_Non-Major_Events>17</Number_of_Interruptions_from_Non-Major_Events>
+<Number_of_Customer_Interruptions_from_Non-Major_Events>580</Number_of_Customer_Interruptions_from_Non-Major_Events>
+<Number_of_Customer-Hours_of_Interruptions_from_Non-Major_Events>1537.77</Number_of_Customer-Hours_of_Interruptions_from_Non-Major_Events>
+<SAIFI_from_Non-Major_Events>0.05</SAIFI_from_Non-Major_Events>
+<SAIDI_from_Non-Major_Events>0.132</SAIDI_from_Non-Major_Events>
+<Total_Number_of_Interruptions>17</Total_Number_of_Interruptions>
+<Total_Number_of_Customer_Interruptions>580</Total_Number_of_Customer_Interruptions>
+<Total_Number_of_Customer-Hours_of_Interruptions>1537.77</Total_Number_of_Customer-Hours_of_Interruptions>
+<Total_SAIFI>0.05</Total_SAIFI>
+<Total_SAIDI>0.132</Total_SAIDI>
+</ED_x0020_2142_x0020_System_x0020_Reliability_x0020_Indicators>
+<ED_x0020_2142_x0020_System_x0020_Reliability_x0020_Indicators>
+<Current_Company_Name>Algoma Power Inc.</Current_Company_Name>
+<Historical_Company_Name>Algoma Power Inc.</Historical_Company_Name>
+<Year>2016</Year>
+<Cause_of_Interruption>Adverse Environment</Cause_of_Interruption>
+<Average_Number_of_Customers_Served>11693</Average_Number_of_Customers_Served>
+<Number_of_Interruptions_from_Major_Events>0</Number_of_Interruptions_from_Major_Events>
+<Number_of_Customer_Interruptions_from_Major_Events>0</Number_of_Customer_Interruptions_from_Major_Events>
+<Number_of_Customer-Hours_of_Interruptions_from_Major_Events>0</Number_of_Customer-Hours_of_Interruptions_from_Major_Events>
+<SAIFI_from_Major_Events>0</SAIFI_from_Major_Events>
+<SAIDI_from_Major_Events>0</SAIDI_from_Major_Events>
+<Number_of_Interruptions_from_Non-Major_Events>4</Number_of_Interruptions_from_Non-Major_Events>
+<Number_of_Customer_Interruptions_from_Non-Major_Events>12</Number_of_Customer_Interruptions_from_Non-Major_Events>
+<Number_of_Customer-Hours_of_Interruptions_from_Non-Major_Events>10.41</Number_of_Customer-Hours_of_Interruptions_from_Non-Major_Events>
+<SAIFI_from_Non-Major_Events>0.001</SAIFI_from_Non-Major_Events>
+<SAIDI_from_Non-Major_Events>0.001</SAIDI_from_Non-Major_Events>
+<Total_Number_of_Interruptions>4</Total_Number_of_Interruptions>
+<Total_Number_of_Customer_Interruptions>12</Total_Number_of_Customer_Interruptions>
+<Total_Number_of_Customer-Hours_of_Interruptions>10.41</Total_Number_of_Customer-Hours_of_Interruptions>
+<Total_SAIFI>0.001</Total_SAIFI>
+<Total_SAIDI>0.001</Total_SAIDI>
+</ED_x0020_2142_x0020_System_x0020_Reliability_x0020_Indicators>
+<ED_x0020_2142_x0020_System_x0020_Reliability_x0020_Indicators>
+<Current_Company_Name>Algoma Power Inc.</Current_Company_Name>
+<Historical_Company_Name>Algoma Power Inc.</Historical_Company_Name>
+<Year>2016</Year>
+<Cause_of_Interruption>Human Element</Cause_of_Interruption>
+<Average_Number_of_Customers_Served>11693</Average_Number_of_Customers_Served>
+<Number_of_Interruptions_from_Major_Events>0</Number_of_Interruptions_from_Major_Events>
+<Number_of_Customer_Interruptions_from_Major_Events>0</Number_of_Customer_Interruptions_from_Major_Eve

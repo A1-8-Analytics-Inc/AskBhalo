@@ -1,0 +1,103 @@
+product:
+  name: Ontario Electricity Demand
+  identifier: energy.ontario.electricity_demand
+  slug: energy.ontario.electricity_demand
+  owner: Ask Bhalo Data Products
+  steward: Ask Bhalo Data Governance
+  version: "1.1.0"
+  status: beta
+  composition_status: composed
+  product_maturity: BETA
+  product_coverage: EXTENDED
+  product_health: unknown
+  domain: energy
+  product_family: Ontario Demand & Consumption
+  jurisdiction: ontario
+  current_release_scope: >
+    Ontario hourly actual demand; Market demand; derived actual-demand metrics;
+    Day-Ahead and Pre-dispatch Total Load forecasts; Real-time Totals 5-minute
+    system measures. Forecast error versus Ontario Demand is not certified.
+  future_scope: >
+    Certified forecast error once comparability is proven; FSA consumption;
+    industrial load; tariff peaks.
+  related_family_concepts: >
+    FSA consumption; industrial-sector load; transmission tariff peak demand.
+    These are not required dependencies of the current BETA contract.
+  description: >
+    BETA Ontario electricity demand product with forecast-versus-actual intelligence.
+    Published actuals remain hourly Ontario and Market Demand. Day-Ahead and
+    Pre-dispatch Total Load forecasts are captured with issue time, target hour,
+    and horizon. Real-time Totals provide 5-minute system measures and coexist
+    with the historical CSV. Forecast error versus Ontario Demand is not certified.
+
+assets:
+  - slug: energy_ontario_system_demand_hourly
+    contract: contracts/system-demand-hourly.yaml
+    grain: one Ontario market hour
+    measurement_type: ACTUAL
+    status: published
+    lifecycle: ACTIVE
+    in_current_contract: true
+  - slug: energy_ontario_demand_forecast_dayahead_hourly
+    contract: contracts/dayahead-demand-forecast.yaml
+    grain: forecast issue/run × target market hour
+    measurement_type: FORECAST
+    status: published
+    lifecycle: ACTIVE
+    in_current_contract: true
+  - slug: energy_ontario_demand_forecast_predispatch_hourly
+    contract: contracts/predispatch-demand-forecast.yaml
+    grain: forecast issue/run × target market hour
+    measurement_type: FORECAST
+    status: published
+    lifecycle: ACTIVE
+    in_current_contract: true
+  - slug: energy_ontario_system_demand_realtime
+    contract: contracts/realtime-system-demand.yaml
+    grain: report version × 5-minute interval
+    measurement_type: ACTUAL
+    status: published
+    lifecycle: ACTIVE
+    in_current_contract: true
+  - slug: energy_ontario_consumption_fsa_hourly
+    contract: contracts/fsa-consumption.yaml
+    grain: FSA × hour
+    measurement_type: ACTUAL
+    status: planned
+    lifecycle: PLANNED
+    in_current_contract: false
+    relationship_kind: RELATED
+  - slug: energy_ontario_industrial_load_monthly
+    contract: contracts/industrial-load.yaml
+    grain: industry sector × reporting month
+    measurement_type: ACTUAL
+    status: planned
+    lifecycle: PLANNED
+    in_current_contract: false
+    relationship_kind: RELATED
+  - slug: energy_ontario_peak_system_demand_monthly
+    contract: contracts/peak-system-demand.yaml
+    grain: reporting month
+    measurement_type: PRELIMINARY
+    status: planned
+    lifecycle: PLANNED
+    in_current_contract: false
+    relationship_kind: RELATED
+
+quality:
+  source: Did the IESO file arrive with the expected schema and hash?
+  dataset: Does each ACTIVE contract asset satisfy its child contract?
+  product: HEALTHY | DEGRADED | STALE | FAILED | UNKNOWN
+  current_product_status: determined at runtime from ACTIVE required dependencies
+
+interfaces:
+  api:
+    - /api/v1/energy/ontario/demand/hourly
+    - /api/v1/energy/ontario/demand/daily
+    - /api/v1/energy/ontario/demand/monthly
+    - /api/v1/energy/ontario/demand/annual
+  metadata:
+    - /api/v1/data-products/energy.ontario.electricity_demand
+    - /api/v1/data-products/energy.ontario.electricity_demand/health
+    - /api/v1/metrics
+    - /api/v1/product-families

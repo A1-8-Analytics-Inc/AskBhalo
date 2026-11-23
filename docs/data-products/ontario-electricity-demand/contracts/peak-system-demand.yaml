@@ -1,0 +1,12 @@
+asset:
+  slug: energy_ontario_peak_system_demand_monthly
+  name: Peak System Demand
+  product: energy.ontario.electricity_demand
+  measurement_type: PRELIMINARY
+  also_supports: FINAL
+  grain: reporting month
+  physical_table: null
+  status: planned
+  notes: >
+    Transmission-tariff peak series. Preserve preliminary vs final. Distinct from
+    calendar-month max of hourly Ontario Demand MW.

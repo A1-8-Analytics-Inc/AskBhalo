@@ -1,0 +1,79 @@
+product:
+  name: Ontario Electricity Demand
+  slug: energy.ontario.electricity_demand
+  owner: Ask Bhalo Data Products
+  version: "1.0.0"
+  status: production
+  domain: energy
+  jurisdiction: ontario
+  description: >
+    Hourly Ontario electricity demand and market demand obtained from the IESO
+    Hourly Ontario and Market Demand report, published as a governed Ask Bhalo
+    data product with lineage, quality status, and derived aggregations.
+
+grain: one row per Ontario geography, IESO market date, and hour ending
+frequency: hourly
+primary_key:
+  - observation_id
+natural_key:
+  - geography_id
+  - market_date
+  - hour_ending
+
+source:
+  publisher: Independent Electricity System Operator
+  dataset: Hourly Ontario and Market Demand
+  access_method: http_get
+  source_url: https://reports-public.ieso.ca/public/Demand/
+  historical_start: "2002-01-01"
+
+refresh:
+  policy: daily current-year file plus on-demand yearly backfill
+  freshness_expectation_hours: 36
+  current_command: python -m data_platform.cli ingest ieso-demand --current
+  backfill_command: python -m data_platform.cli ingest ieso-demand --year YYYY
+
+units:
+  ontario_demand_mw: megawatt
+  market_demand_mw: megawatt
+  derived_energy: megawatt-hour  # demand_mw * 1 hour
+
+schema:
+  observation_id: {type: uuid, required: true, nullable: false}
+  jurisdiction_code: {type: string, required: true, nullable: false}
+  geography_id: {type: uuid, required: true, nullable: false}
+  market_date: {type: date, required: true, nullable: false}
+  hour_ending: {type: integer, required: true, nullable: false, domain: "1-24"}
+  interval_start_local: {type: timestamptz, required: true, nullable: false, timezone: EST}
+  interval_end_local: {type: timestamptz, required: true, nullable: false, timezone: EST}
+  interval_start_utc: {type: timestamptz, required: true, nullable: false}
+  interval_end_utc: {type: timestamptz, required: true, nullable: false}
+  timezone: {type: string, required: true, nullable: false, value: EST}
+  ontario_demand_mw: {type: number, required: true, nullable: false, unit: MW}
+  market_demand_mw: {type: number, required: true, nullable: false, unit: MW}
+  source_dataset_id: {type: uuid, required: true, nullable: false}
+  source_ingestion_id: {type: uuid, required: true, nullable: false}
+  source_record_reference: {type: string, required: true, nullable: false}
+  data_product_version: {type: string, required: true, nullable: false}
+  quality_status: {type: string, required: true, nullable: false}
+  created_at: {type: timestamptz, required: true, nullable: false}
+
+quality_expectations:
+  completeness: required fields 100% populated
+  uniqueness: natural key unique
+  validity: hour_ending in 1-24; demand numeric and >= 0
+  timeliness: current refresh within 36 hours of latest IESO interval when mode=current
+  referential_integrity: every row binds dataset, ingestion, geography, metrics
+  schema_stability: required source columns present
+  publication_gate: any critical failure blocks curated upsert
+
+breaking_change_policy: >
+  A breaking change is a change to grain, required fields, units, time convention,
+  or natural key. Breaking changes require a new data product version (major bump)
+  and an updated contract. Pipeline-only changes do not bump this version.
+
+known_limitations:
+  - IESO EST year-round hours, not America/Toronto DST wall clock
+  - Ontario-wide only; no zones
+  - 1994-2002 archive not included
+  - Current-year source revisions upsert the curated grain

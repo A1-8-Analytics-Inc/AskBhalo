@@ -1,0 +1,9 @@
+asset:
+  slug: energy_ontario_industrial_load_monthly
+  name: Industrial Demand
+  product: energy.ontario.electricity_demand
+  measurement_type: ACTUAL
+  grain: industry sector × reporting month
+  physical_table: null
+  status: planned
+  notes: IESO NAICS attribution is approximate. Component context for Ontario demand, not a substitute.

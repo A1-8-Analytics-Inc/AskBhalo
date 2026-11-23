@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document docID="PredispTotals" xmlns="http://www.ieso.ca/schema">
+<DocHeader>
+<DocTitle>Predispatch Totals Report</DocTitle>
+<DocRevision>1</DocRevision>
+<CreatedAt>2026-08-25T11:00:00</CreatedAt>
+</DocHeader>
+<DocBody>
+<DeliveryDate>2026-08-25</DeliveryDate>
+<Energies>
+<HourlyConstrainedEnergy>
+<DeliveryHour>12</DeliveryHour>
+<MQ><MarketQuantity>Total Energy</MarketQuantity><EnergyMW>18100</EnergyMW></MQ>
+<MQ><MarketQuantity>Total Loss</MarketQuantity><EnergyMW>390</EnergyMW></MQ>
+<MQ><MarketQuantity>Total Load</MarketQuantity><EnergyMW>17710</EnergyMW></MQ>
+<MQ><MarketQuantity>Total Dispatchable Load Scheduled OFF</MarketQuantity><EnergyMW>680</EnergyMW></MQ>
+<MQ><MarketQuantity>Total 10S</MarketQuantity><EnergyMW>240</EnergyMW></MQ>
+<MQ><MarketQuantity>Total 10N</MarketQuantity><EnergyMW>980</EnergyMW></MQ>
+<MQ><MarketQuantity>Total 30R</MarketQuantity><EnergyMW>140</EnergyMW></MQ>
+</HourlyConstrainedEnergy>
+<HourlyConstrainedEnergy>
+<DeliveryHour>13</DeliveryHour>
+<MQ><MarketQuantity>Total Energy</MarketQuantity><EnergyMW>18600</EnergyMW></MQ>
+<MQ><MarketQuantity>Total Loss</MarketQuantity><EnergyMW>410</EnergyMW></MQ>
+<MQ><MarketQuantity>Total Load</MarketQuantity><EnergyMW>18190</EnergyMW></MQ>
+<MQ><MarketQuantity>Total Dispatchable Load Scheduled OFF</MarketQuantity><EnergyMW>680</EnergyMW></MQ>
+<MQ><MarketQuantity>Total 10S</MarketQuantity><EnergyMW>240</EnergyMW></MQ>
+<MQ><MarketQuantity>Total 10N</MarketQuantity><EnergyMW>980</EnergyMW></MQ>
+<MQ><MarketQuantity>Total 30R</MarketQuantity><EnergyMW>140</EnergyMW></MQ>
+</HourlyConstrainedEnergy>
+</Energies>
+</DocBody>
+</Document>

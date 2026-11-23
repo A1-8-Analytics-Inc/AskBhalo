@@ -1,0 +1,13 @@
+asset:
+  slug: energy_ontario_consumption_fsa_hourly
+  name: FSA Consumption
+  product: energy.ontario.electricity_demand
+  measurement_type: ACTUAL
+  grain: FSA × hour
+  unit: kWh
+  universe: Residential and small general service <50 kW
+  physical_table: null
+  status: planned
+  notes: >
+    Consumption, not Ontario system demand. Different quantity, unit, geography,
+    and customer universe. Do not convert kWh to system MW.

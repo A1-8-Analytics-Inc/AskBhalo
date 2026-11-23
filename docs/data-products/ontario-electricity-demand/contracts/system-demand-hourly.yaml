@@ -1,0 +1,17 @@
+asset:
+  slug: energy_ontario_system_demand_hourly
+  name: System Demand Actuals
+  product: energy.ontario.electricity_demand
+  measurement_type: ACTUAL
+  grain: one Ontario market hour
+  physical_table: cur_energy_electricity_demand_hourly
+  unit: MW
+  timezone: EST year-round (UTC−5)
+  status: published
+  source:
+    primary_catalog: Real-time Totals Report
+    historical_catalog: Hourly Ontario and Market Demand CSV 2002–present
+    ingested: Hourly Ontario and Market Demand CSV
+  natural_key: [geography_id, market_date, hour_ending]
+  measures: [ontario_demand_mw, market_demand_mw]
+  notes: Ontario Demand is not Market Demand. Energy-equivalent MWh = MW × 1 hour.

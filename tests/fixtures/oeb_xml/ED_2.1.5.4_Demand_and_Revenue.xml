@@ -1,0 +1,1470 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dataroot xmlns:od="urn:schemas-microsoft-com:officedata">
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2017</Year>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Rate_Class_-_Generic>Embedded Distributor(s)</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>49923.55</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>1.061867E+07</Metered_Consumption_in_kWh_>
+<Demand_in_kW>0</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2017</Year>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Rate_Class_-_Generic>Sentinel Lighting Connections</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>62889.77</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>737087</Metered_Consumption_in_kWh_>
+<Demand_in_kW>1727</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2017</Year>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Rate_Class_-_Generic>Street Lighting Connections</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>7933632</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>1.329435E+08</Metered_Consumption_in_kWh_>
+<Demand_in_kW>372721</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2017</Year>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Rate_Class_-_Generic>Unmetered Scattered Load Connections</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>1715525</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>4.236061E+07</Metered_Consumption_in_kWh_>
+<Demand_in_kW>0</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2017</Year>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Rate_Class_-_Generic>General Service &lt; 50 kW</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>7.310821E+07</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>2.517908E+09</Metered_Consumption_in_kWh_>
+<Demand_in_kW>0</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2017</Year>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Rate_Class_-_Generic>General Service &gt;= 50 kW</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>1.499643E+08</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>1.227583E+10</Metered_Consumption_in_kWh_>
+<Demand_in_kW>3.222377E+07</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2017</Year>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Rate_Class_-_Generic>Large User</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>1.212859E+07</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>2.659248E+09</Metered_Consumption_in_kWh_>
+<Demand_in_kW>4925544</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2017</Year>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Rate_Class_-_Generic>Residential</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>2.7795E+08</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>6.762754E+09</Metered_Consumption_in_kWh_>
+<Demand_in_kW>0</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2017</Year>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Rate_Class_-_Generic>Sub Transmission Customers</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>0</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>0</Metered_Consumption_in_kWh_>
+<Demand_in_kW>0</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2018</Year>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Rate_Class_-_Generic>Embedded Distributor(s)</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>51600.47</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>3402773</Metered_Consumption_in_kWh_>
+<Demand_in_kW>0</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2018</Year>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Rate_Class_-_Generic>Sentinel Lighting Connections</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>63426.7</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>768701</Metered_Consumption_in_kWh_>
+<Demand_in_kW>2116</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2018</Year>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Rate_Class_-_Generic>Street Lighting Connections</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>7321520</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>1.159482E+08</Metered_Consumption_in_kWh_>
+<Demand_in_kW>332333</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2018</Year>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Rate_Class_-_Generic>Unmetered Scattered Load Connections</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>1773377</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>4.255558E+07</Metered_Consumption_in_kWh_>
+<Demand_in_kW>0</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2018</Year>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Rate_Class_-_Generic>General Service &lt; 50 kW</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>7.623174E+07</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>2.660639E+09</Metered_Consumption_in_kWh_>
+<Demand_in_kW>0</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2018</Year>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Rate_Class_-_Generic>General Service &gt;= 50 kW</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>1.512931E+08</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>1.261229E+10</Metered_Consumption_in_kWh_>
+<Demand_in_kW>3.243553E+07</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2018</Year>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Rate_Class_-_Generic>Large User</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>1.181433E+07</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>2.685576E+09</Metered_Consumption_in_kWh_>
+<Demand_in_kW>4876581</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2018</Year>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Rate_Class_-_Generic>Residential</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>2.855934E+08</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>7.318384E+09</Metered_Consumption_in_kWh_>
+<Demand_in_kW>0</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2018</Year>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Rate_Class_-_Generic>Sub Transmission Customers</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>0</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>0</Metered_Consumption_in_kWh_>
+<Demand_in_kW>0</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2019</Year>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Rate_Class_-_Generic>Embedded Distributor(s)</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>17091.05</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>15915</Metered_Consumption_in_kWh_>
+<Demand_in_kW>0</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2019</Year>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Rate_Class_-_Generic>Sentinel Lighting Connections</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>56738.39</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>672672</Metered_Consumption_in_kWh_>
+<Demand_in_kW>1840</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2019</Year>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Rate_Class_-_Generic>Street Lighting Connections</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>6191209</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>1.15237E+08</Metered_Consumption_in_kWh_>
+<Demand_in_kW>334089</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2019</Year>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Rate_Class_-_Generic>Unmetered Scattered Load Connections</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>1814637</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>4.607737E+07</Metered_Consumption_in_kWh_>
+<Demand_in_kW>0</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2019</Year>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Rate_Class_-_Generic>General Service &lt; 50 kW</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>7.768176E+07</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>2.729854E+09</Metered_Consumption_in_kWh_>
+<Demand_in_kW>0</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2019</Year>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Rate_Class_-_Generic>General Service &gt;= 50 kW</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>1.587857E+08</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>1.328362E+10</Metered_Consumption_in_kWh_>
+<Demand_in_kW>3.448059E+07</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2019</Year>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Rate_Class_-_Generic>Large User</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>1.32164E+07</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>2.904896E+09</Metered_Consumption_in_kWh_>
+<Demand_in_kW>5227753</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2019</Year>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Rate_Class_-_Generic>Residential</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>3.00909E+08</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>7.409614E+09</Metered_Consumption_in_kWh_>
+<Demand_in_kW>0</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2019</Year>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Rate_Class_-_Generic>Sub Transmission Customers</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>0</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>0</Metered_Consumption_in_kWh_>
+<Demand_in_kW>0</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2020</Year>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Rate_Class_-_Generic>Embedded Distributor(s)</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>-5208.46</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>3.556079E+07</Metered_Consumption_in_kWh_>
+<Demand_in_kW>0</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2020</Year>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Rate_Class_-_Generic>Sentinel Lighting Connections</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>58400.96</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>691579.2</Metered_Consumption_in_kWh_>
+<Demand_in_kW>1793.36</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2020</Year>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Rate_Class_-_Generic>Street Lighting Connections</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>7424594</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>1.079371E+08</Metered_Consumption_in_kWh_>
+<Demand_in_kW>301089.2</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2020</Year>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Rate_Class_-_Generic>Unmetered Scattered Load Connections</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>2242988</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>4.444094E+07</Metered_Consumption_in_kWh_>
+<Demand_in_kW>0</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2020</Year>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Rate_Class_-_Generic>General Service &lt; 50 kW</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>7.942818E+07</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>2.560466E+09</Metered_Consumption_in_kWh_>
+<Demand_in_kW>0</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2020</Year>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Rate_Class_-_Generic>General Service &gt;= 50 kW</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>1.583745E+08</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>1.247612E+10</Metered_Consumption_in_kWh_>
+<Demand_in_kW>3.303371E+07</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2020</Year>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Rate_Class_-_Generic>Large User</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>1.238938E+07</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>2.76141E+09</Metered_Consumption_in_kWh_>
+<Demand_in_kW>4982140</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2020</Year>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Rate_Class_-_Generic>Residential</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>3.072323E+08</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>8.224508E+09</Metered_Consumption_in_kWh_>
+<Demand_in_kW>0</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2020</Year>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Rate_Class_-_Generic>Sub Transmission Customers</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>0</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>0</Metered_Consumption_in_kWh_>
+<Demand_in_kW>0</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2021</Year>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Rate_Class_-_Generic>Embedded Distributor(s)</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>26153.59</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>2.022055E+07</Metered_Consumption_in_kWh_>
+<Demand_in_kW>0</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2021</Year>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Rate_Class_-_Generic>Sentinel Lighting Connections</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>56493.87</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>647492</Metered_Consumption_in_kWh_>
+<Demand_in_kW>1760</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2021</Year>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Rate_Class_-_Generic>Street Lighting Connections</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>8106301</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>1.054335E+08</Metered_Consumption_in_kWh_>
+<Demand_in_kW>297315</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2021</Year>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Rate_Class_-_Generic>Unmetered Scattered Load Connections</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>1960222</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>4.465179E+07</Metered_Consumption_in_kWh_>
+<Demand_in_kW>0</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2021</Year>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Rate_Class_-_Generic>General Service &lt; 50 kW</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>7.971381E+07</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>2.583514E+09</Metered_Consumption_in_kWh_>
+<Demand_in_kW>0</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2021</Year>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Rate_Class_-_Generic>General Service &gt;= 50 kW</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>1.640736E+08</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>1.278568E+10</Metered_Consumption_in_kWh_>
+<Demand_in_kW>3.327389E+07</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2021</Year>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Rate_Class_-_Generic>Large User</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>1.345727E+07</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>2.712998E+09</Metered_Consumption_in_kWh_>
+<Demand_in_kW>4998510</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2021</Year>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Rate_Class_-_Generic>Residential</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>3.166678E+08</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>8.147631E+09</Metered_Consumption_in_kWh_>
+<Demand_in_kW>0</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2021</Year>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Rate_Class_-_Generic>Sub Transmission Customers</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>0</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>0</Metered_Consumption_in_kWh_>
+<Demand_in_kW>0</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2022</Year>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Rate_Class_-_Generic>Embedded Distributor(s)</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>10.09</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>0</Metered_Consumption_in_kWh_>
+<Demand_in_kW>0</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2022</Year>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Rate_Class_-_Generic>Sentinel Lighting Connections</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>57662.45</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>661318</Metered_Consumption_in_kWh_>
+<Demand_in_kW>1711</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2022</Year>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Rate_Class_-_Generic>Street Lighting Connections</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>8502556</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>9.572272E+07</Metered_Consumption_in_kWh_>
+<Demand_in_kW>268723</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2022</Year>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Rate_Class_-_Generic>Unmetered Scattered Load Connections</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>2079234</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>4.514809E+07</Metered_Consumption_in_kWh_>
+<Demand_in_kW>0</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2022</Year>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Rate_Class_-_Generic>General Service &lt; 50 kW</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>8.561426E+07</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>2.762054E+09</Metered_Consumption_in_kWh_>
+<Demand_in_kW>0</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2022</Year>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Rate_Class_-_Generic>General Service &gt;= 50 kW</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>1.720159E+08</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>1.313897E+10</Metered_Consumption_in_kWh_>
+<Demand_in_kW>3.432403E+07</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2022</Year>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Rate_Class_-_Generic>Large User</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>1.424688E+07</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>2.764679E+09</Metered_Consumption_in_kWh_>
+<Demand_in_kW>5004235</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2022</Year>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Rate_Class_-_Generic>Residential</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>3.242022E+08</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>8.17318E+09</Metered_Consumption_in_kWh_>
+<Demand_in_kW>0</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2022</Year>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Rate_Class_-_Generic>Sub Transmission Customers</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>0</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>0</Metered_Consumption_in_kWh_>
+<Demand_in_kW>0</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2023</Year>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Rate_Class_-_Generic>Embedded Distributor(s)</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>4811.55</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>0</Metered_Consumption_in_kWh_>
+<Demand_in_kW>0</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2023</Year>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Rate_Class_-_Generic>Sentinel Lighting Connections</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>58060.44</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>674688.4</Metered_Consumption_in_kWh_>
+<Demand_in_kW>1732.283</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2023</Year>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Rate_Class_-_Generic>Street Lighting Connections</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>8133124</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>9.325853E+07</Metered_Consumption_in_kWh_>
+<Demand_in_kW>261428</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2023</Year>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Rate_Class_-_Generic>Unmetered Scattered Load Connections</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>2217574</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>4.488205E+07</Metered_Consumption_in_kWh_>
+<Demand_in_kW>0</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2023</Year>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Rate_Class_-_Generic>General Service &lt; 50 kW</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>8.842942E+07</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>2.733972E+09</Metered_Consumption_in_kWh_>
+<Demand_in_kW>0</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2023</Year>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Rate_Class_-_Generic>General Service &gt;= 50 kW</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>1.727964E+08</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>1.307095E+10</Metered_Consumption_in_kWh_>
+<Demand_in_kW>3.387415E+07</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2023</Year>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Rate_Class_-_Generic>Large User</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>1.539316E+07</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>2.796904E+09</Metered_Consumption_in_kWh_>
+<Demand_in_kW>5061844</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2023</Year>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Rate_Class_-_Generic>Residential</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>3.411736E+08</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>7.991401E+09</Metered_Consumption_in_kWh_>
+<Demand_in_kW>0</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2023</Year>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Rate_Class_-_Generic>Sub Transmission Customers</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>0</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>0</Metered_Consumption_in_kWh_>
+<Demand_in_kW>0</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2024</Year>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Rate_Class_-_Generic>Embedded Distributor(s)</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>10195.97</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>2951233</Metered_Consumption_in_kWh_>
+<Demand_in_kW>0</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2024</Year>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Rate_Class_-_Generic>Sentinel Lighting Connections</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>66065.82</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>520081.6</Metered_Consumption_in_kWh_>
+<Demand_in_kW>1987.752</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2024</Year>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Rate_Class_-_Generic>Street Lighting Connections</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>8529756</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>9.269947E+07</Metered_Consumption_in_kWh_>
+<Demand_in_kW>262019.2</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2024</Year>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Rate_Class_-_Generic>Unmetered Scattered Load Connections</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>2301126</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>4.649723E+07</Metered_Consumption_in_kWh_>
+<Demand_in_kW>0</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2024</Year>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Rate_Class_-_Generic>General Service &lt; 50 kW</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>9.395837E+07</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>2.798409E+09</Metered_Consumption_in_kWh_>
+<Demand_in_kW>0</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2024</Year>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Rate_Class_-_Generic>General Service &gt;= 50 kW</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>1.81446E+08</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>1.313838E+10</Metered_Consumption_in_kWh_>
+<Demand_in_kW>3.380654E+07</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2024</Year>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Rate_Class_-_Generic>Large User</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>1.703478E+07</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>2.803189E+09</Metered_Consumption_in_kWh_>
+<Demand_in_kW>5177460</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2024</Year>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Rate_Class_-_Generic>Residential</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>3.614346E+08</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>8.291608E+09</Metered_Consumption_in_kWh_>
+<Demand_in_kW>0</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2024</Year>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Rate_Class_-_Generic>Sub Transmission Customers</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>0</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>0</Metered_Consumption_in_kWh_>
+<Demand_in_kW>0</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Enersource Hydro Mississauga Inc.</Historical_Company_Name>
+<Year>2015</Year>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Rate_Class_-_Generic>Embedded Distributor(s)</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>0</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>0</Metered_Consumption_in_kWh_>
+<Demand_in_kW>0</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Enersource Hydro Mississauga Inc.</Historical_Company_Name>
+<Year>2015</Year>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Rate_Class_-_Generic>Sentinel Lighting Connections</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>0</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>0</Metered_Consumption_in_kWh_>
+<Demand_in_kW>0</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Enersource Hydro Mississauga Inc.</Historical_Company_Name>
+<Year>2015</Year>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Rate_Class_-_Generic>Street Lighting Connections</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>1320696</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>2.508666E+07</Metered_Consumption_in_kWh_>
+<Demand_in_kW>71869</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Enersource Hydro Mississauga Inc.</Historical_Company_Name>
+<Year>2015</Year>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Rate_Class_-_Generic>Unmetered Scattered Load Connections</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>476966</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>1.075294E+07</Metered_Consumption_in_kWh_>
+<Demand_in_kW>0</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Enersource Hydro Mississauga Inc.</Historical_Company_Name>
+<Year>2015</Year>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Rate_Class_-_Generic>General Service &lt; 50 kW</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>1.722205E+07</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>6.50941E+08</Metered_Consumption_in_kWh_>
+<Demand_in_kW>0</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Enersource Hydro Mississauga Inc.</Historical_Company_Name>
+<Year>2015</Year>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Rate_Class_-_Generic>General Service &gt;= 50 kW</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>5.025532E+07</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>4.109345E+09</Metered_Consumption_in_kWh_>
+<Demand_in_kW>1.056256E+07</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Enersource Hydro Mississauga Inc.</Historical_Company_Name>
+<Year>2015</Year>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Rate_Class_-_Generic>Large User</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>5795028</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>9.3189E+08</Metered_Consumption_in_kWh_>
+<Demand_in_kW>1732631</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Enersource Hydro Mississauga Inc.</Historical_Company_Name>
+<Year>2015</Year>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Rate_Class_-_Generic>Residential</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>5.010312E+07</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>1.475669E+09</Metered_Consumption_in_kWh_>
+<Demand_in_kW>0</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Enersource Hydro Mississauga Inc.</Historical_Company_Name>
+<Year>2015</Year>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Rate_Class_-_Generic>Sub Transmission Customers</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>0</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>0</Metered_Consumption_in_kWh_>
+<Demand_in_kW>0</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Enersource Hydro Mississauga Inc.</Historical_Company_Name>
+<Year>2016</Year>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Rate_Class_-_Generic>Embedded Distributor(s)</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>0</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>0</Metered_Consumption_in_kWh_>
+<Demand_in_kW>0</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Enersource Hydro Mississauga Inc.</Historical_Company_Name>
+<Year>2016</Year>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Rate_Class_-_Generic>Sentinel Lighting Connections</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>0</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>0</Metered_Consumption_in_kWh_>
+<Demand_in_kW>0</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Enersource Hydro Mississauga Inc.</Historical_Company_Name>
+<Year>2016</Year>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Rate_Class_-_Generic>Street Lighting Connections</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>1276135</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>1.641363E+07</Metered_Consumption_in_kWh_>
+<Demand_in_kW>45704</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Enersource Hydro Mississauga Inc.</Historical_Company_Name>
+<Year>2016</Year>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Rate_Class_-_Generic>Unmetered Scattered Load Connections</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>512569</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>1.124638E+07</Metered_Consumption_in_kWh_>
+<Demand_in_kW>0</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Enersource Hydro Mississauga Inc.</Historical_Company_Name>
+<Year>2016</Year>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Rate_Class_-_Generic>General Service &lt; 50 kW</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>1.812176E+07</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>6.653907E+08</Metered_Consumption_in_kWh_>
+<Demand_in_kW>0</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Enersource Hydro Mississauga Inc.</Historical_Company_Name>
+<Year>2016</Year>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Rate_Class_-_Generic>General Service &gt;= 50 kW</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>5.115022E+07</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>4.112298E+09</Metered_Consumption_in_kWh_>
+<Demand_in_kW>1.05996E+07</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Enersource Hydro Mississauga Inc.</Historical_Company_Name>
+<Year>2016</Year>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Rate_Class_-_Generic>Large User</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>6083631</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>9.89947E+08</Metered_Consumption_in_kWh_>
+<Demand_in_kW>1770337</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Enersource Hydro Mississauga Inc.</Historical_Company_Name>
+<Year>2016</Year>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Rate_Class_-_Generic>Residential</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>5.267704E+07</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>1.532961E+09</Metered_Consumption_in_kWh_>
+<Demand_in_kW>0</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Enersource Hydro Mississauga Inc.</Historical_Company_Name>
+<Year>2016</Year>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Rate_Class_-_Generic>Sub Transmission Customers</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>0</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>0</Metered_Consumption_in_kWh_>
+<Demand_in_kW>0</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Guelph Hydro Electric Systems Inc.</Historical_Company_Name>
+<Year>2015</Year>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Rate_Class_-_Generic>Embedded Distributor(s)</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>0</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>0</Metered_Consumption_in_kWh_>
+<Demand_in_kW>0</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Guelph Hydro Electric Systems Inc.</Historical_Company_Name>
+<Year>2015</Year>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Rate_Class_-_Generic>Sentinel Lighting Connections</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>959.3</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>20199.57</Metered_Consumption_in_kWh_>
+<Demand_in_kW>56</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Guelph Hydro Electric Systems Inc.</Historical_Company_Name>
+<Year>2015</Year>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Rate_Class_-_Generic>Street Lighting Connections</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>395785.8</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>1.003958E+07</Metered_Consumption_in_kWh_>
+<Demand_in_kW>28029</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Guelph Hydro Electric Systems Inc.</Historical_Company_Name>
+<Year>2015</Year>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Rate_Class_-_Generic>Unmetered Scattered Load Connections</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>7387.48</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>1896821</Metered_Consumption_in_kWh_>
+<Demand_in_kW>0</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Guelph Hydro Electric Systems Inc.</Historical_Company_Name>
+<Year>2015</Year>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Rate_Class_-_Generic>General Service &lt; 50 kW</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>3494879</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>1.445699E+08</Metered_Consumption_in_kWh_>
+<Demand_in_kW>0</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Guelph Hydro Electric Systems Inc.</Historical_Company_Name>
+<Year>2015</Year>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Rate_Class_-_Generic>General Service &gt;= 50 kW</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>7050380</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>9.348785E+08</Metered_Consumption_in_kWh_>
+<Demand_in_kW>2083176</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Guelph Hydro Electric Systems Inc.</Historical_Company_Name>
+<Year>2015</Year>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Rate_Class_-_Generic>Large User</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>1328281</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>2.924175E+08</Metered_Consumption_in_kWh_>
+<Demand_in_kW>524780</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Guelph Hydro Electric Systems Inc.</Historical_Company_Name>
+<Year>2015</Year>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Rate_Class_-_Generic>Residential</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>1.65017E+07</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>3.885062E+08</Metered_Consumption_in_kWh_>
+<Demand_in_kW>0</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Guelph Hydro Electric Systems Inc.</Historical_Company_Name>
+<Year>2015</Year>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Rate_Class_-_Generic>Sub Transmission Customers</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>0</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>0</Metered_Consumption_in_kWh_>
+<Demand_in_kW>0</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Guelph Hydro Electric Systems Inc.</Historical_Company_Name>
+<Year>2016</Year>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Rate_Class_-_Generic>Embedded Distributor(s)</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>0</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>0</Metered_Consumption_in_kWh_>
+<Demand_in_kW>0</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Guelph Hydro Electric Systems Inc.</Historical_Company_Name>
+<Year>2016</Year>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Rate_Class_-_Generic>Sentinel Lighting Connections</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>853.01</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>18187.7</Metered_Consumption_in_kWh_>
+<Demand_in_kW>50.78</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Guelph Hydro Electric Systems Inc.</Historical_Company_Name>
+<Year>2016</Year>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Rate_Class_-_Generic>Street Lighting Connections</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>350247.3</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>1.019477E+07</Metered_Consumption_in_kWh_>
+<Demand_in_kW>28336.84</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Guelph Hydro Electric Systems Inc.</Historical_Company_Name>
+<Year>2016</Year>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Rate_Class_-_Generic>Unmetered Scattered Load Connections</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>884.71</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>1915482</Metered_Consumption_in_kWh_>
+<Demand_in_kW>0</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Guelph Hydro Electric Systems Inc.</Historical_Company_Name>
+<Year>2016</Year>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Rate_Class_-_Generic>General Service &lt; 50 kW</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>2658409</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>1.380482E+08</Metered_Consumption_in_kWh_>
+<Demand_in_kW>0</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Guelph Hydro Electric Systems Inc.</Historical_Company_Name>
+<Year>2016</Year>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Rate_Class_-_Generic>General Service &gt;= 50 kW</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>7310382</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>9.273833E+08</Metered_Consumption_in_kWh_>
+<Demand_in_kW>2111093</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Guelph Hydro Electric Systems Inc.</Historical_Company_Name>
+<Year>2016</Year>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Rate_Class_-_Generic>Large User</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>1556038</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>2.253237E+08</Metered_Consumption_in_kWh_>
+<Demand_in_kW>505278.2</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Guelph Hydro Electric Systems Inc.</Historical_Company_Name>
+<Year>2016</Year>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Rate_Class_-_Generic>Residential</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>1.77692E+07</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>3.721185E+08</Metered_Consumption_in_kWh_>
+<Demand_in_kW>0</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Guelph Hydro Electric Systems Inc.</Historical_Company_Name>
+<Year>2016</Year>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Rate_Class_-_Generic>Sub Transmission Customers</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>0</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>0</Metered_Consumption_in_kWh_>
+<Demand_in_kW>0</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Guelph Hydro Electric Systems Inc.</Historical_Company_Name>
+<Year>2017</Year>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Rate_Class_-_Generic>Embedded Distributor(s)</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>0</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>0</Metered_Consumption_in_kWh_>
+<Demand_in_kW>0</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Guelph Hydro Electric Systems Inc.</Historical_Company_Name>
+<Year>2017</Year>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Rate_Class_-_Generic>Sentinel Lighting Connections</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>1717.06</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>18294.11</Metered_Consumption_in_kWh_>
+<Demand_in_kW>51.09</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Guelph Hydro Electric Systems Inc.</Historical_Company_Name>
+<Year>2017</Year>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Rate_Class_-_Generic>Street Lighting Connections</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>330757.6</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>1.02361E+07</Metered_Consumption_in_kWh_>
+<Demand_in_kW>28486.39</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Guelph Hydro Electric Systems Inc.</Historical_Company_Name>
+<Year>2017</Year>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Rate_Class_-_Generic>Unmetered Scattered Load Connections</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>73437.95</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>1923140</Metered_Consumption_in_kWh_>
+<Demand_in_kW>0</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Guelph Hydro Electric Systems Inc.</Historical_Company_Name>
+<Year>2017</Year>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Rate_Class_-_Generic>General Service &lt; 50 kW</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>2963144</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>1.362571E+08</Metered_Consumption_in_kWh_>
+<Demand_in_kW>0</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Guelph Hydro Electric Systems Inc.</Historical_Company_Name>
+<Year>2017</Year>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Rate_Class_-_Generic>General Service &gt;= 50 kW</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>7926628</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>9.219438E+08</Metered_Consumption_in_kWh_>
+<Demand_in_kW>2202630</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Guelph Hydro Electric Systems Inc.</Historical_Company_Name>
+<Year>2017</Year>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Rate_Class_-_Generic>Large User</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>1758617</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>1.893472E+08</Metered_Consumption_in_kWh_>
+<Demand_in_kW>398562.7</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Guelph Hydro Electric Systems Inc.</Historical_Company_Name>
+<Year>2017</Year>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Rate_Class_-_Generic>Residential</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>1.603155E+07</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>3.424423E+08</Metered_Consumption_in_kWh_>
+<Demand_in_kW>0</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Guelph Hydro Electric Systems Inc.</Historical_Company_Name>
+<Year>2017</Year>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Rate_Class_-_Generic>Sub Transmission Customers</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>0</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>0</Metered_Consumption_in_kWh_>
+<Demand_in_kW>0</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Guelph Hydro Electric Systems Inc.</Historical_Company_Name>
+<Year>2018</Year>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Rate_Class_-_Generic>Embedded Distributor(s)</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>0</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>0</Metered_Consumption_in_kWh_>
+<Demand_in_kW>0</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Guelph Hydro Electric Systems Inc.</Historical_Company_Name>
+<Year>2018</Year>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Rate_Class_-_Generic>Sentinel Lighting Connections</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>3514.79</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>18188.97</Metered_Consumption_in_kWh_>
+<Demand_in_kW>50.76</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Guelph Hydro Electric Systems Inc.</Historical_Company_Name>
+<Year>2018</Year>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Rate_Class_-_Generic>Street Lighting Connections</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>361592.1</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>1.018275E+07</Metered_Consumption_in_kWh_>
+<Demand_in_kW>28424.58</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Guelph Hydro Electric Systems Inc.</Historical_Company_Name>
+<Year>2018</Year>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Rate_Class_-_Generic>Unmetered Scattered Load Connections</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>72710.65</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>1810678</Metered_Consumption_in_kWh_>
+<Demand_in_kW>0</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Guelph Hydro Electric Systems Inc.</Historical_Company_Name>
+<Year>2018</Year>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Rate_Class_-_Generic>General Service &lt; 50 kW</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>2714401</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>1.422091E+08</Metered_Consumption_in_kWh_>
+<Demand_in_kW>0</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Guelph Hydro Electric Systems Inc.</Historical_Company_Name>
+<Year>2018</Year>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Rate_Class_-_Generic>General Service &gt;= 50 kW</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>7867752</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>9.427681E+08</Metered_Consumption_in_kWh_>
+<Demand_in_kW>2232923</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Guelph Hydro Electric Systems Inc.</Historical_Company_Name>
+<Year>2018</Year>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Rate_Class_-_Generic>Large User</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>1375127</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>1.97429E+08</Metered_Consumption_in_kWh_>
+<Demand_in_kW>423180</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Guelph Hydro Electric Systems Inc.</Historical_Company_Name>
+<Year>2018</Year>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Rate_Class_-_Generic>Residential</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>1.835663E+07</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>3.840418E+08</Metered_Consumption_in_kWh_>
+<Demand_in_kW>0</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Guelph Hydro Electric Systems Inc.</Historical_Company_Name>
+<Year>2018</Year>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Rate_Class_-_Generic>Sub Transmission Customers</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>0</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>0</Metered_Consumption_in_kWh_>
+<Demand_in_kW>0</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Horizon Utilities Corporation</Historical_Company_Name>
+<Year>2015</Year>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Rate_Class_-_Generic>Embedded Distributor(s)</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>0</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>0</Metered_Consumption_in_kWh_>
+<Demand_in_kW>0</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Horizon Utilities Corporation</Historical_Company_Name>
+<Year>2015</Year>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Rate_Class_-_Generic>Sentinel Lighting Connections</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>42290</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>432551</Metered_Consumption_in_kWh_>
+<Demand_in_kW>1234</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Horizon Utilities Corporation</Historical_Company_Name>
+<Year>2015</Year>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Rate_Class_-_Generic>Street Lighting Connections</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>2581498</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>3.516872E+07</Metered_Consumption_in_kWh_>
+<Demand_in_kW>98824</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Horizon Utilities Corporation</Historical_Company_Name>
+<Year>2015</Year>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Rate_Class_-_Generic>Unmetered Scattered Load Connections</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>446642</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>1.153331E+07</Metered_Consumption_in_kWh_>
+<Demand_in_kW>0</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Horizon Utilities Corporation</Historical_Company_Name>
+<Year>2015</Year>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Rate_Class_-_Generic>General Service &lt; 50 kW</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>1.538036E+07</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>5.951068E+08</Metered_Consumption_in_kWh_>
+<Demand_in_kW>0</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Horizon Utilities Corporation</Historical_Company_Name>
+<Year>2015</Year>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Rate_Class_-_Generic>General Service &gt;= 50 kW</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>2.00282E+07</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>1.825363E+09</Metered_Consumption_in_kWh_>
+<Demand_in_kW>5021568</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Horizon Utilities Corporation</Historical_Company_Name>
+<Year>2015</Year>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Rate_Class_-_Generic>Large User</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>3015732</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>1.357611E+09</Metered_Consumption_in_kWh_>
+<Demand_in_kW>2427493</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Horizon Utilities Corporation</Historical_Company_Name>
+<Year>2015</Year>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Rate_Class_-_Generic>Residential</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>6.697636E+07</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>1.6023E+09</Metered_Consumption_in_kWh_>
+<Demand_in_kW>0</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Horizon Utilities Corporation</Historical_Company_Name>
+<Year>2015</Year>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Rate_Class_-_Generic>Sub Transmission Customers</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>0</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>0</Metered_Consumption_in_kWh_>
+<Demand_in_kW>0</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Horizon Utilities Corporation</Historical_Company_Name>
+<Year>2016</Year>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Rate_Class_-_Generic>Embedded Distributor(s)</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>0</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>0</Metered_Consumption_in_kWh_>
+<Demand_in_kW>0</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Horizon Utilities Corporation</Historical_Company_Name>
+<Year>2016</Year>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Rate_Class_-_Generic>Sentinel Lighting Connections</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>44109</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>438985</Metered_Consumption_in_kWh_>
+<Demand_in_kW>1213</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Horizon Utilities Corporation</Historical_Company_Name>
+<Year>2016</Year>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Rate_Class_-_Generic>Street Lighting Connections</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>1997191</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>3.186463E+07</Metered_Consumption_in_kWh_>
+<Demand_in_kW>88666</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Horizon Utilities Corporation</Historical_Company_Name>
+<Year>2016</Year>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Rate_Class_-_Generic>Unmetered Scattered Load Connections</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>459741</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>1.157107E+07</Metered_Consumption_in_kWh_>
+<Demand_in_kW>0</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Horizon Utilities Corporation</Historical_Company_Name>
+<Year>2016</Year>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Rate_Class_-_Generic>General Service &lt; 50 kW</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>1.58071E+07</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>5.951487E+08</Metered_Consumption_in_kWh_>
+<Demand_in_kW>0</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Horizon Utilities Corporation</Historical_Company_Name>
+<Year>2016</Year>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Rate_Class_-_Generic>General Service &gt;= 50 kW</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>2.059021E+07</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>1.811884E+09</Metered_Consumption_in_kWh_>
+<Demand_in_kW>4895437</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Horizon Utilities Corporation</Historical_Company_Name>
+<Year>2016</Year>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Rate_Class_-_Generic>Large User</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>3233692</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>1.313955E+09</Metered_Consumption_in_kWh_>
+<Demand_in_kW>2413643</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Horizon Utilities Corporation</Historical_Company_Name>
+<Year>2016</Year>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Rate_Class_-_Generic>Residential</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>7.023854E+07</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>1.647804E+09</Metered_Consumption_in_kWh_>
+<Demand_in_kW>0</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Horizon Utilities Corporation</Historical_Company_Name>
+<Year>2016</Year>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Rate_Class_-_Generic>Sub Transmission Customers</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>0</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>0</Metered_Consumption_in_kWh_>
+<Demand_in_kW>0</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Hydro One Brampton Networks Inc.</Historical_Company_Name>
+<Year>2015</Year>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Rate_Class_-_Generic>Embedded Distributor(s)</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>48265.79</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>9368608</Metered_Consumption_in_kWh_>
+<Demand_in_kW>0</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Hydro One Brampton Networks Inc.</Historical_Company_Name>
+<Year>2015</Year>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Rate_Class_-_Generic>Sentinel Lighting Connections</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>0</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>0</Metered_Consumption_in_kWh_>
+<Demand_in_kW>0</Demand_in_kW>
+</Demand_x0020_and_x0020_Revenue>
+<Demand_x0020_and_x0020_Revenue>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Hydro One Brampton Networks Inc.</Historical_Company_Name>
+<Year>2015</Year>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Rate_Class_-_Generic>Street Lighting Connections</Rate_Class_-_Generic>
+<Annual_Billings_-_USoA_4080_-_Dollars>1638701</Annual_Billings_-_USoA_4080_-_Dollars>
+<Metered_Consumption_in_kWh_>3.338072E+07</Metered_Consumptio

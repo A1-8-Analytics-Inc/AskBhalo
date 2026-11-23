@@ -1,0 +1,1394 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dataroot xmlns:od="urn:schemas-microsoft-com:officedata">
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2017</Year>
+<Rate_Class>Embedded Distributor(s)</Rate_Class>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Total_Customers_or_Connections>1</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2017</Year>
+<Rate_Class>General Service &lt; 50 kW</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>79168</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2017</Year>
+<Rate_Class>General Service &gt;= 50 kW</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>12983</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2017</Year>
+<Rate_Class>Large User</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>29</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2017</Year>
+<Rate_Class>Residential</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>889842</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2017</Year>
+<Rate_Class>Sentinel Lighting Connections</Rate_Class>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Total_Customers_or_Connections>518</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2017</Year>
+<Rate_Class>Street Lighting Connections</Rate_Class>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Total_Customers_or_Connections>213634</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2017</Year>
+<Rate_Class>Unmetered Scattered Load Connections</Rate_Class>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Total_Customers_or_Connections>10598</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2018</Year>
+<Rate_Class>Embedded Distributor(s)</Rate_Class>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Total_Customers_or_Connections>1</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2018</Year>
+<Rate_Class>General Service &lt; 50 kW</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>79584</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2018</Year>
+<Rate_Class>General Service &gt;= 50 kW</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>13173</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2018</Year>
+<Rate_Class>Large User</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>28</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2018</Year>
+<Rate_Class>Residential</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>898317</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2018</Year>
+<Rate_Class>Sentinel Lighting Connections</Rate_Class>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Total_Customers_or_Connections>510</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2018</Year>
+<Rate_Class>Street Lighting Connections</Rate_Class>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Total_Customers_or_Connections>214772</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2018</Year>
+<Rate_Class>Unmetered Scattered Load Connections</Rate_Class>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Total_Customers_or_Connections>10718</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2019</Year>
+<Rate_Class>Embedded Distributor(s)</Rate_Class>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Total_Customers_or_Connections>1</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2019</Year>
+<Rate_Class>General Service &lt; 50 kW</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>84405</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2019</Year>
+<Rate_Class>General Service &gt;= 50 kW</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>13910</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2019</Year>
+<Rate_Class>Large User</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>33</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2019</Year>
+<Rate_Class>Residential</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>956265</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2019</Year>
+<Rate_Class>Sentinel Lighting Connections</Rate_Class>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Total_Customers_or_Connections>505</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2019</Year>
+<Rate_Class>Street Lighting Connections</Rate_Class>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Total_Customers_or_Connections>230685</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2019</Year>
+<Rate_Class>Unmetered Scattered Load Connections</Rate_Class>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Total_Customers_or_Connections>11276</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2020</Year>
+<Rate_Class>Embedded Distributor(s)</Rate_Class>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Total_Customers_or_Connections>1</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2020</Year>
+<Rate_Class>General Service &lt; 50 kW</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>85262</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2020</Year>
+<Rate_Class>General Service &gt;= 50 kW</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>13762</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2020</Year>
+<Rate_Class>Large User</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>31</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2020</Year>
+<Rate_Class>Residential</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>962985</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2020</Year>
+<Rate_Class>Sentinel Lighting Connections</Rate_Class>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Total_Customers_or_Connections>489</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2020</Year>
+<Rate_Class>Street Lighting Connections</Rate_Class>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Total_Customers_or_Connections>231795</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2020</Year>
+<Rate_Class>Unmetered Scattered Load Connections</Rate_Class>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Total_Customers_or_Connections>11160</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2021</Year>
+<Rate_Class>Embedded Distributor(s)</Rate_Class>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Total_Customers_or_Connections>1</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2021</Year>
+<Rate_Class>General Service &lt; 50 kW</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>85845</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2021</Year>
+<Rate_Class>General Service &gt;= 50 kW</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>13711</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2021</Year>
+<Rate_Class>Large User</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>29</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2021</Year>
+<Rate_Class>Residential</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>970098</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2021</Year>
+<Rate_Class>Sentinel Lighting Connections</Rate_Class>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Total_Customers_or_Connections>470</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2021</Year>
+<Rate_Class>Street Lighting Connections</Rate_Class>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Total_Customers_or_Connections>232430</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2021</Year>
+<Rate_Class>Unmetered Scattered Load Connections</Rate_Class>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Total_Customers_or_Connections>11251</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2022</Year>
+<Rate_Class>Embedded Distributor(s)</Rate_Class>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Total_Customers_or_Connections>1</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2022</Year>
+<Rate_Class>General Service &lt; 50 kW</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>87149</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2022</Year>
+<Rate_Class>General Service &gt;= 50 kW</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>12952</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2022</Year>
+<Rate_Class>Large User</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>30</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2022</Year>
+<Rate_Class>Residential</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>976406</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2022</Year>
+<Rate_Class>Sentinel Lighting Connections</Rate_Class>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Total_Customers_or_Connections>462</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2022</Year>
+<Rate_Class>Street Lighting Connections</Rate_Class>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Total_Customers_or_Connections>235451</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2022</Year>
+<Rate_Class>Unmetered Scattered Load Connections</Rate_Class>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Total_Customers_or_Connections>11255</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2023</Year>
+<Rate_Class>Embedded Distributor(s)</Rate_Class>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Total_Customers_or_Connections>1</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2023</Year>
+<Rate_Class>General Service &lt; 50 kW</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>87802</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2023</Year>
+<Rate_Class>General Service &gt;= 50 kW</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>12607</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2023</Year>
+<Rate_Class>Large User</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>33</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2023</Year>
+<Rate_Class>Residential</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>982204</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2023</Year>
+<Rate_Class>Sentinel Lighting Connections</Rate_Class>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Total_Customers_or_Connections>442</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2023</Year>
+<Rate_Class>Street Lighting Connections</Rate_Class>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Total_Customers_or_Connections>236505</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2023</Year>
+<Rate_Class>Unmetered Scattered Load Connections</Rate_Class>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Total_Customers_or_Connections>11352</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2024</Year>
+<Rate_Class>Embedded Distributor(s)</Rate_Class>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Total_Customers_or_Connections>1</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2024</Year>
+<Rate_Class>General Service &lt; 50 kW</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>88209</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2024</Year>
+<Rate_Class>General Service &gt;= 50 kW</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>12470</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2024</Year>
+<Rate_Class>Large User</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>36</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2024</Year>
+<Rate_Class>Residential</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>985462</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2024</Year>
+<Rate_Class>Sentinel Lighting Connections</Rate_Class>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Total_Customers_or_Connections>433</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2024</Year>
+<Rate_Class>Street Lighting Connections</Rate_Class>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Total_Customers_or_Connections>241236</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Alectra Utilities Corporation</Historical_Company_Name>
+<Year>2024</Year>
+<Rate_Class>Unmetered Scattered Load Connections</Rate_Class>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Total_Customers_or_Connections>11254</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Enersource Hydro Mississauga Inc.</Historical_Company_Name>
+<Year>2015</Year>
+<Rate_Class>General Service &lt; 50 kW</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>35822</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Enersource Hydro Mississauga Inc.</Historical_Company_Name>
+<Year>2015</Year>
+<Rate_Class>General Service &gt;= 50 kW</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>8856</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Enersource Hydro Mississauga Inc.</Historical_Company_Name>
+<Year>2015</Year>
+<Rate_Class>Large User</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>18</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Enersource Hydro Mississauga Inc.</Historical_Company_Name>
+<Year>2015</Year>
+<Rate_Class>Residential</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>362524</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Enersource Hydro Mississauga Inc.</Historical_Company_Name>
+<Year>2015</Year>
+<Rate_Class>Street Lighting Connections</Rate_Class>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Total_Customers_or_Connections>100454</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Enersource Hydro Mississauga Inc.</Historical_Company_Name>
+<Year>2015</Year>
+<Rate_Class>Unmetered Scattered Load Connections</Rate_Class>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Total_Customers_or_Connections>5996</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Enersource Hydro Mississauga Inc.</Historical_Company_Name>
+<Year>2016</Year>
+<Rate_Class>General Service &lt; 50 kW</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>18025</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Enersource Hydro Mississauga Inc.</Historical_Company_Name>
+<Year>2016</Year>
+<Rate_Class>General Service &gt;= 50 kW</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>4470</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Enersource Hydro Mississauga Inc.</Historical_Company_Name>
+<Year>2016</Year>
+<Rate_Class>Large User</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>9</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Enersource Hydro Mississauga Inc.</Historical_Company_Name>
+<Year>2016</Year>
+<Rate_Class>Residential</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>182224</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Enersource Hydro Mississauga Inc.</Historical_Company_Name>
+<Year>2016</Year>
+<Rate_Class>Street Lighting Connections</Rate_Class>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Total_Customers_or_Connections>50555</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Enersource Hydro Mississauga Inc.</Historical_Company_Name>
+<Year>2016</Year>
+<Rate_Class>Unmetered Scattered Load Connections</Rate_Class>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Total_Customers_or_Connections>3098</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Guelph Hydro Electric Systems Inc.</Historical_Company_Name>
+<Year>2015</Year>
+<Rate_Class>General Service &lt; 50 kW</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>4035</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Guelph Hydro Electric Systems Inc.</Historical_Company_Name>
+<Year>2015</Year>
+<Rate_Class>General Service &gt;= 50 kW</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>617</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Guelph Hydro Electric Systems Inc.</Historical_Company_Name>
+<Year>2015</Year>
+<Rate_Class>Large User</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>5</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Guelph Hydro Electric Systems Inc.</Historical_Company_Name>
+<Year>2015</Year>
+<Rate_Class>Residential</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>49132</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Guelph Hydro Electric Systems Inc.</Historical_Company_Name>
+<Year>2015</Year>
+<Rate_Class>Sentinel Lighting Connections</Rate_Class>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Total_Customers_or_Connections>35</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Guelph Hydro Electric Systems Inc.</Historical_Company_Name>
+<Year>2015</Year>
+<Rate_Class>Street Lighting Connections</Rate_Class>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Total_Customers_or_Connections>13756</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Guelph Hydro Electric Systems Inc.</Historical_Company_Name>
+<Year>2015</Year>
+<Rate_Class>Unmetered Scattered Load Connections</Rate_Class>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Total_Customers_or_Connections>554</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Guelph Hydro Electric Systems Inc.</Historical_Company_Name>
+<Year>2016</Year>
+<Rate_Class>General Service &lt; 50 kW</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>4033</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Guelph Hydro Electric Systems Inc.</Historical_Company_Name>
+<Year>2016</Year>
+<Rate_Class>General Service &gt;= 50 kW</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>583</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Guelph Hydro Electric Systems Inc.</Historical_Company_Name>
+<Year>2016</Year>
+<Rate_Class>Large User</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>5</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Guelph Hydro Electric Systems Inc.</Historical_Company_Name>
+<Year>2016</Year>
+<Rate_Class>Residential</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>49793</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Guelph Hydro Electric Systems Inc.</Historical_Company_Name>
+<Year>2016</Year>
+<Rate_Class>Sentinel Lighting Connections</Rate_Class>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Total_Customers_or_Connections>35</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Guelph Hydro Electric Systems Inc.</Historical_Company_Name>
+<Year>2016</Year>
+<Rate_Class>Street Lighting Connections</Rate_Class>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Total_Customers_or_Connections>13971</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Guelph Hydro Electric Systems Inc.</Historical_Company_Name>
+<Year>2016</Year>
+<Rate_Class>Unmetered Scattered Load Connections</Rate_Class>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Total_Customers_or_Connections>559</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Guelph Hydro Electric Systems Inc.</Historical_Company_Name>
+<Year>2017</Year>
+<Rate_Class>General Service &lt; 50 kW</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>4079</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Guelph Hydro Electric Systems Inc.</Historical_Company_Name>
+<Year>2017</Year>
+<Rate_Class>General Service &gt;= 50 kW</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>614</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Guelph Hydro Electric Systems Inc.</Historical_Company_Name>
+<Year>2017</Year>
+<Rate_Class>Large User</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>4</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Guelph Hydro Electric Systems Inc.</Historical_Company_Name>
+<Year>2017</Year>
+<Rate_Class>Residential</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>50542</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Guelph Hydro Electric Systems Inc.</Historical_Company_Name>
+<Year>2017</Year>
+<Rate_Class>Sentinel Lighting Connections</Rate_Class>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Total_Customers_or_Connections>35</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Guelph Hydro Electric Systems Inc.</Historical_Company_Name>
+<Year>2017</Year>
+<Rate_Class>Street Lighting Connections</Rate_Class>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Total_Customers_or_Connections>14000</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Guelph Hydro Electric Systems Inc.</Historical_Company_Name>
+<Year>2017</Year>
+<Rate_Class>Unmetered Scattered Load Connections</Rate_Class>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Total_Customers_or_Connections>558</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Guelph Hydro Electric Systems Inc.</Historical_Company_Name>
+<Year>2018</Year>
+<Rate_Class>General Service &lt; 50 kW</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>4134</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Guelph Hydro Electric Systems Inc.</Historical_Company_Name>
+<Year>2018</Year>
+<Rate_Class>General Service &gt;= 50 kW</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>621</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Guelph Hydro Electric Systems Inc.</Historical_Company_Name>
+<Year>2018</Year>
+<Rate_Class>Large User</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>4</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Guelph Hydro Electric Systems Inc.</Historical_Company_Name>
+<Year>2018</Year>
+<Rate_Class>Residential</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>50914</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Guelph Hydro Electric Systems Inc.</Historical_Company_Name>
+<Year>2018</Year>
+<Rate_Class>Sentinel Lighting Connections</Rate_Class>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Total_Customers_or_Connections>35</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Guelph Hydro Electric Systems Inc.</Historical_Company_Name>
+<Year>2018</Year>
+<Rate_Class>Street Lighting Connections</Rate_Class>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Total_Customers_or_Connections>14152</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Guelph Hydro Electric Systems Inc.</Historical_Company_Name>
+<Year>2018</Year>
+<Rate_Class>Unmetered Scattered Load Connections</Rate_Class>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Total_Customers_or_Connections>559</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Horizon Utilities Corporation</Historical_Company_Name>
+<Year>2015</Year>
+<Rate_Class>General Service &lt; 50 kW</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>37368</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Horizon Utilities Corporation</Historical_Company_Name>
+<Year>2015</Year>
+<Rate_Class>General Service &gt;= 50 kW</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>4050</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Horizon Utilities Corporation</Historical_Company_Name>
+<Year>2015</Year>
+<Rate_Class>Large User</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>22</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Horizon Utilities Corporation</Historical_Company_Name>
+<Year>2015</Year>
+<Rate_Class>Residential</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>442833</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Horizon Utilities Corporation</Historical_Company_Name>
+<Year>2015</Year>
+<Rate_Class>Sentinel Lighting Connections</Rate_Class>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Total_Customers_or_Connections>786</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Horizon Utilities Corporation</Historical_Company_Name>
+<Year>2015</Year>
+<Rate_Class>Street Lighting Connections</Rate_Class>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Total_Customers_or_Connections>105974</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Horizon Utilities Corporation</Historical_Company_Name>
+<Year>2015</Year>
+<Rate_Class>Unmetered Scattered Load Connections</Rate_Class>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Total_Customers_or_Connections>6089</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Horizon Utilities Corporation</Historical_Company_Name>
+<Year>2016</Year>
+<Rate_Class>General Service &lt; 50 kW</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>18774</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Horizon Utilities Corporation</Historical_Company_Name>
+<Year>2016</Year>
+<Rate_Class>General Service &gt;= 50 kW</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>2017</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Horizon Utilities Corporation</Historical_Company_Name>
+<Year>2016</Year>
+<Rate_Class>Large User</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>12</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Horizon Utilities Corporation</Historical_Company_Name>
+<Year>2016</Year>
+<Rate_Class>Residential</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>223311</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Horizon Utilities Corporation</Historical_Company_Name>
+<Year>2016</Year>
+<Rate_Class>Sentinel Lighting Connections</Rate_Class>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Total_Customers_or_Connections>384</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Horizon Utilities Corporation</Historical_Company_Name>
+<Year>2016</Year>
+<Rate_Class>Street Lighting Connections</Rate_Class>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Total_Customers_or_Connections>53042</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Horizon Utilities Corporation</Historical_Company_Name>
+<Year>2016</Year>
+<Rate_Class>Unmetered Scattered Load Connections</Rate_Class>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Total_Customers_or_Connections>3019</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Hydro One Brampton Networks Inc.</Historical_Company_Name>
+<Year>2015</Year>
+<Rate_Class>Embedded Distributor(s)</Rate_Class>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Total_Customers_or_Connections>1</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Hydro One Brampton Networks Inc.</Historical_Company_Name>
+<Year>2015</Year>
+<Rate_Class>General Service &lt; 50 kW</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>9374</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Hydro One Brampton Networks Inc.</Historical_Company_Name>
+<Year>2015</Year>
+<Rate_Class>General Service &gt;= 50 kW</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>1630</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Hydro One Brampton Networks Inc.</Historical_Company_Name>
+<Year>2015</Year>
+<Rate_Class>Large User</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>6</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Hydro One Brampton Networks Inc.</Historical_Company_Name>
+<Year>2015</Year>
+<Rate_Class>Residential</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>143095</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Hydro One Brampton Networks Inc.</Historical_Company_Name>
+<Year>2015</Year>
+<Rate_Class>Street Lighting Connections</Rate_Class>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Total_Customers_or_Connections>19361</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Hydro One Brampton Networks Inc.</Historical_Company_Name>
+<Year>2015</Year>
+<Rate_Class>Unmetered Scattered Load Connections</Rate_Class>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Total_Customers_or_Connections>1542</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Hydro One Brampton Networks Inc.</Historical_Company_Name>
+<Year>2016</Year>
+<Rate_Class>Embedded Distributor(s)</Rate_Class>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Total_Customers_or_Connections>1</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Hydro One Brampton Networks Inc.</Historical_Company_Name>
+<Year>2016</Year>
+<Rate_Class>General Service &lt; 50 kW</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>9989</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Hydro One Brampton Networks Inc.</Historical_Company_Name>
+<Year>2016</Year>
+<Rate_Class>General Service &gt;= 50 kW</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>1658</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Hydro One Brampton Networks Inc.</Historical_Company_Name>
+<Year>2016</Year>
+<Rate_Class>Large User</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>6</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Hydro One Brampton Networks Inc.</Historical_Company_Name>
+<Year>2016</Year>
+<Rate_Class>Residential</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>146977</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Hydro One Brampton Networks Inc.</Historical_Company_Name>
+<Year>2016</Year>
+<Rate_Class>Street Lighting Connections</Rate_Class>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Total_Customers_or_Connections>19570</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>Hydro One Brampton Networks Inc.</Historical_Company_Name>
+<Year>2016</Year>
+<Rate_Class>Unmetered Scattered Load Connections</Rate_Class>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Total_Customers_or_Connections>1470</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>PowerStream Inc.</Historical_Company_Name>
+<Year>2015</Year>
+<Rate_Class>General Service &lt; 50 kW</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>32425</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>PowerStream Inc.</Historical_Company_Name>
+<Year>2015</Year>
+<Rate_Class>General Service &gt;= 50 kW</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>4921</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>PowerStream Inc.</Historical_Company_Name>
+<Year>2015</Year>
+<Rate_Class>Large User</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>2</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>PowerStream Inc.</Historical_Company_Name>
+<Year>2015</Year>
+<Rate_Class>Residential</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>321424</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>PowerStream Inc.</Historical_Company_Name>
+<Year>2015</Year>
+<Rate_Class>Sentinel Lighting Connections</Rate_Class>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Total_Customers_or_Connections>195</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>PowerStream Inc.</Historical_Company_Name>
+<Year>2015</Year>
+<Rate_Class>Street Lighting Connections</Rate_Class>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Total_Customers_or_Connections>87180</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>PowerStream Inc.</Historical_Company_Name>
+<Year>2015</Year>
+<Rate_Class>Unmetered Scattered Load Connections</Rate_Class>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Total_Customers_or_Connections>2928</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>PowerStream Inc.</Historical_Company_Name>
+<Year>2016</Year>
+<Rate_Class>General Service &lt; 50 kW</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>32397</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>PowerStream Inc.</Historical_Company_Name>
+<Year>2016</Year>
+<Rate_Class>General Service &gt;= 50 kW</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>6365</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>PowerStream Inc.</Historical_Company_Name>
+<Year>2016</Year>
+<Rate_Class>Large User</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>2</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>PowerStream Inc.</Historical_Company_Name>
+<Year>2016</Year>
+<Rate_Class>Residential</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>325741</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>PowerStream Inc.</Historical_Company_Name>
+<Year>2016</Year>
+<Rate_Class>Sentinel Lighting Connections</Rate_Class>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Total_Customers_or_Connections>189</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>PowerStream Inc.</Historical_Company_Name>
+<Year>2016</Year>
+<Rate_Class>Street Lighting Connections</Rate_Class>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Total_Customers_or_Connections>88914</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Alectra Utilities Corporation</Current_Company_Name>
+<Historical_Company_Name>PowerStream Inc.</Historical_Company_Name>
+<Year>2016</Year>
+<Rate_Class>Unmetered Scattered Load Connections</Rate_Class>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Total_Customers_or_Connections>2962</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Algoma Power Inc.</Current_Company_Name>
+<Historical_Company_Name>Algoma Power Inc.</Historical_Company_Name>
+<Year>2015</Year>
+<Rate_Class>General Service &gt;= 50 kW</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>43</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Algoma Power Inc.</Current_Company_Name>
+<Historical_Company_Name>Algoma Power Inc.</Historical_Company_Name>
+<Year>2015</Year>
+<Rate_Class>Residential</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>11635</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Algoma Power Inc.</Current_Company_Name>
+<Historical_Company_Name>Algoma Power Inc.</Historical_Company_Name>
+<Year>2015</Year>
+<Rate_Class>Street Lighting Connections</Rate_Class>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Total_Customers_or_Connections>1063</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Algoma Power Inc.</Current_Company_Name>
+<Historical_Company_Name>Algoma Power Inc.</Historical_Company_Name>
+<Year>2016</Year>
+<Rate_Class>General Service &gt;= 50 kW</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>42</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Algoma Power Inc.</Current_Company_Name>
+<Historical_Company_Name>Algoma Power Inc.</Historical_Company_Name>
+<Year>2016</Year>
+<Rate_Class>Residential</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>11665</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Algoma Power Inc.</Current_Company_Name>
+<Historical_Company_Name>Algoma Power Inc.</Historical_Company_Name>
+<Year>2016</Year>
+<Rate_Class>Street Lighting Connections</Rate_Class>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Total_Customers_or_Connections>1070</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Algoma Power Inc.</Current_Company_Name>
+<Historical_Company_Name>Algoma Power Inc.</Historical_Company_Name>
+<Year>2017</Year>
+<Rate_Class>General Service &gt;= 50 kW</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>39</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Algoma Power Inc.</Current_Company_Name>
+<Historical_Company_Name>Algoma Power Inc.</Historical_Company_Name>
+<Year>2017</Year>
+<Rate_Class>Residential</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>11685</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Algoma Power Inc.</Current_Company_Name>
+<Historical_Company_Name>Algoma Power Inc.</Historical_Company_Name>
+<Year>2017</Year>
+<Rate_Class>Street Lighting Connections</Rate_Class>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Total_Customers_or_Connections>1070</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Algoma Power Inc.</Current_Company_Name>
+<Historical_Company_Name>Algoma Power Inc.</Historical_Company_Name>
+<Year>2018</Year>
+<Rate_Class>General Service &gt;= 50 kW</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>39</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Algoma Power Inc.</Current_Company_Name>
+<Historical_Company_Name>Algoma Power Inc.</Historical_Company_Name>
+<Year>2018</Year>
+<Rate_Class>Residential</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>11682</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Algoma Power Inc.</Current_Company_Name>
+<Historical_Company_Name>Algoma Power Inc.</Historical_Company_Name>
+<Year>2018</Year>
+<Rate_Class>Street Lighting Connections</Rate_Class>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Total_Customers_or_Connections>1075</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Algoma Power Inc.</Current_Company_Name>
+<Historical_Company_Name>Algoma Power Inc.</Historical_Company_Name>
+<Year>2019</Year>
+<Rate_Class>General Service &gt;= 50 kW</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>40</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Algoma Power Inc.</Current_Company_Name>
+<Historical_Company_Name>Algoma Power Inc.</Historical_Company_Name>
+<Year>2019</Year>
+<Rate_Class>Residential</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>11692</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Algoma Power Inc.</Current_Company_Name>
+<Historical_Company_Name>Algoma Power Inc.</Historical_Company_Name>
+<Year>2019</Year>
+<Rate_Class>Street Lighting Connections</Rate_Class>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Total_Customers_or_Connections>1074</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Algoma Power Inc.</Current_Company_Name>
+<Historical_Company_Name>Algoma Power Inc.</Historical_Company_Name>
+<Year>2020</Year>
+<Rate_Class>General Service &gt;= 50 kW</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>41</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Algoma Power Inc.</Current_Company_Name>
+<Historical_Company_Name>Algoma Power Inc.</Historical_Company_Name>
+<Year>2020</Year>
+<Rate_Class>Residential</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>12083</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Algoma Power Inc.</Current_Company_Name>
+<Historical_Company_Name>Algoma Power Inc.</Historical_Company_Name>
+<Year>2020</Year>
+<Rate_Class>Street Lighting Connections</Rate_Class>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Total_Customers_or_Connections>1136</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Algoma Power Inc.</Current_Company_Name>
+<Historical_Company_Name>Algoma Power Inc.</Historical_Company_Name>
+<Year>2021</Year>
+<Rate_Class>General Service &gt;= 50 kW</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>44</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Algoma Power Inc.</Current_Company_Name>
+<Historical_Company_Name>Algoma Power Inc.</Historical_Company_Name>
+<Year>2021</Year>
+<Rate_Class>Residential</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>12183</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Algoma Power Inc.</Current_Company_Name>
+<Historical_Company_Name>Algoma Power Inc.</Historical_Company_Name>
+<Year>2021</Year>
+<Rate_Class>Street Lighting Connections</Rate_Class>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Total_Customers_or_Connections>1146</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Algoma Power Inc.</Current_Company_Name>
+<Historical_Company_Name>Algoma Power Inc.</Historical_Company_Name>
+<Year>2022</Year>
+<Rate_Class>General Service &lt; 50 kW</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>1049</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Algoma Power Inc.</Current_Company_Name>
+<Historical_Company_Name>Algoma Power Inc.</Historical_Company_Name>
+<Year>2022</Year>
+<Rate_Class>General Service &gt;= 50 kW</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>47</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Algoma Power Inc.</Current_Company_Name>
+<Historical_Company_Name>Algoma Power Inc.</Historical_Company_Name>
+<Year>2022</Year>
+<Rate_Class>Residential</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>11236</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Algoma Power Inc.</Current_Company_Name>
+<Historical_Company_Name>Algoma Power Inc.</Historical_Company_Name>
+<Year>2022</Year>
+<Rate_Class>Street Lighting Connections</Rate_Class>
+<Customer_or_Connections>Connections</Customer_or_Connections>
+<Total_Customers_or_Connections>1146</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Algoma Power Inc.</Current_Company_Name>
+<Historical_Company_Name>Algoma Power Inc.</Historical_Company_Name>
+<Year>2023</Year>
+<Rate_Class>General Service &lt; 50 kW</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>1061</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Algoma Power Inc.</Current_Company_Name>
+<Historical_Company_Name>Algoma Power Inc.</Historical_Company_Name>
+<Year>2023</Year>
+<Rate_Class>General Service &gt;= 50 kW</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>47</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<ED_x0020_212_x0020_Customers_x0020__x0026__x0020_Connections>
+<Current_Company_Name>Algoma Power Inc.</Current_Company_Name>
+<Historical_Company_Name>Algoma Power Inc.</Historical_Company_Name>
+<Year>2023</Year>
+<Rate_Class>Residential</Rate_Class>
+<Customer_or_Connections>Customers</Customer_or_Connections>
+<Total_Customers_or_Connections>11320</Total_Customers_or_Connections>
+</ED_x0020_212_x0020_Custome

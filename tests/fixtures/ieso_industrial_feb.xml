@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document xmlns="http://www.ieso.ca/schema">
+<DocHeader>
+<DocTitle>Industrial Load by Sector</DocTitle>
+<CreatedAt>2026-03-15T10:00:00</CreatedAt>
+</DocHeader>
+<DocBody>
+<ReportMonth>202602</ReportMonth>
+<AQEW>
+<DeliveryDate>2026-02-01</DeliveryDate>
+<AQEW_Hour>
+<Hour>1</Hour>
+<QtyDirectConnect>5200</QtyDirectConnect>
+<QtyLdc>820</QtyLdc>
+<QtyElecPower>120</QtyElecPower>
+<QtyIronSteel>220</QtyIronSteel>
+<QtyManufactr>330</QtyManufactr>
+<QtyMetalOre>42</QtyMetalOre>
+<QtyMotorVehicle>160</QtyMotorVehicle>
+<QtyOtherIndstr>95</QtyOtherIndstr>
+<QtyPetroCoal>72</QtyPetroCoal>
+<QtyPulpPaper>52</QtyPulpPaper>
+</AQEW_Hour>
+</AQEW>
+</DocBody>
+</Document>

@@ -1,0 +1,13 @@
+asset:
+  slug: energy_ontario_system_demand_realtime
+  name: Real-Time System Demand
+  product: energy.ontario.electricity_demand
+  measurement_type: ACTUAL
+  grain: report version × 5-minute interval
+  physical_table: cur_energy_realtime_interval
+  status: published
+  lifecycle: ACTIVE
+  in_current_contract: true
+  notes: >
+    Coexists with historical hourly Ontario Demand. Includes ONTARIO DEMAND and Total Load
+    as distinct measures. Does not replace PUB_Demand.

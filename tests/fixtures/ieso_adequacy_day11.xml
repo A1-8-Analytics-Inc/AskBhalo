@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document xmlns="http://www.ieso.ca/schema">
+<DocHeader>
+<DocTitle>Adequacy Report</DocTitle>
+<CreatedAt>2026-08-14T08:00:00</CreatedAt>
+</DocHeader>
+<DocBody>
+<DeliveryDate>2026-08-25</DeliveryDate>
+<ForecastDemand>
+<OntarioDemand>
+<ForecastOntDemand>
+<Demand><DeliveryHour>1</DeliveryHour><EnergyMW>16000</EnergyMW></Demand>
+</ForecastOntDemand>
+<AverageDemand>
+<Demand><DeliveryHour>1</DeliveryHour><EnergyMW>15800</EnergyMW></Demand>
+</AverageDemand>
+<PeakDemand>
+<Demand><DeliveryHour>1</DeliveryHour><EnergyMW></EnergyMW></Demand>
+</PeakDemand>
+<WindEmbedded>
+<Embedded><DeliveryHour>1</DeliveryHour><EnergyMW>900</EnergyMW></Embedded>
+</WindEmbedded>
+<SolarEmbedded>
+<Embedded><DeliveryHour>1</DeliveryHour><EnergyMW>200</EnergyMW></Embedded>
+</SolarEmbedded>
+</OntarioDemand>
+<TotalRequirements>
+<Requirement><DeliveryHour>1</DeliveryHour><EnergyMW>17000</EnergyMW></Requirement>
+</TotalRequirements>
+<ExcessCapacities>
+<Capacity><DeliveryHour>1</DeliveryHour><EnergyMW>1000</EnergyMW></Capacity>
+</ExcessCapacities>
+<ExcessEnergies>
+<Energy><DeliveryHour>1</DeliveryHour><EnergyMWhr>500</EnergyMWhr></Energy>
+</ExcessEnergies>
+</ForecastDemand>
+<ForecastSupply>
+<TotalSupplies>
+<Supply><DeliveryHour>1</DeliveryHour><EnergyMW>18000</EnergyMW></Supply>
+</TotalSupplies>
+</ForecastSupply>
+</DocBody>
+</Document>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document docID="RealtimeTotals" xmlns="http://www.ieso.ca/schema">
+<DocHeader>
+<DocTitle>Realtime Totals Report</DocTitle>
+<DocRevision>1</DocRevision>
+<CreatedAt>2026-08-25T13:10:00</CreatedAt>
+</DocHeader>
+<DocBody>
+<DeliveryDate>2026-08-25</DeliveryDate>
+<DeliveryHour>14</DeliveryHour>
+<Energies>
+<IntervalEnergy>
+<Interval>1</Interval>
+<MQ><MarketQuantity>Total Energy</MarketQuantity><EnergyMW>19300</EnergyMW></MQ>
+<MQ><MarketQuantity>Total Loss</MarketQuantity><EnergyMW>410</EnergyMW></MQ>
+<MQ><MarketQuantity>Total Load</MarketQuantity><EnergyMW>18890</EnergyMW></MQ>
+<MQ><MarketQuantity>Total Dispatch Load Scheduled OFF</MarketQuantity><EnergyMW>5</EnergyMW></MQ>
+<MQ><MarketQuantity>Total 10S</MarketQuantity><EnergyMW>340</EnergyMW></MQ>
+<MQ><MarketQuantity>Total 10N</MarketQuantity><EnergyMW>600</EnergyMW></MQ>
+<MQ><MarketQuantity>Total 30R</MarketQuantity><EnergyMW>430</EnergyMW></MQ>
+<MQ><MarketQuantity>ONTARIO DEMAND</MarketQuantity><EnergyMW>17900</EnergyMW></MQ>
+<Flag>DSO-RD</Flag>
+</IntervalEnergy>
+<IntervalEnergy>
+<Interval>2</Interval>
+<MQ><MarketQuantity>Total Energy</MarketQuantity><EnergyMW>19320</EnergyMW></MQ>
+<MQ><MarketQuantity>Total Loss</MarketQuantity><EnergyMW>412</EnergyMW></MQ>
+<MQ><MarketQuantity>Total Load</MarketQuantity><EnergyMW>18908</EnergyMW></MQ>
+<MQ><MarketQuantity>Total Dispatch Load Scheduled OFF</MarketQuantity><EnergyMW>5</EnergyMW></MQ>
+<MQ><MarketQuantity>Total 10S</MarketQuantity><EnergyMW>340</EnergyMW></MQ>
+<MQ><MarketQuantity>Total 10N</MarketQuantity><EnergyMW>600</EnergyMW></MQ>
+<MQ><MarketQuantity>Total 30R</MarketQuantity><EnergyMW>430</EnergyMW></MQ>
+<MQ><MarketQuantity>ONTARIO DEMAND</MarketQuantity><EnergyMW>17920</EnergyMW></MQ>
+<Flag>DSO-RD</Flag>
+</IntervalEnergy>
+</Energies>
+</DocBody>
+</Document>
