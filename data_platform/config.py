@@ -1,7 +1,7 @@
 from functools import lru_cache
 from pathlib import Path
 
-from pydantic import Field
+from pydantic import Field, field_validator
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 
@@ -42,6 +42,14 @@ class Settings(BaseSettings):
     publisher_slug: str = "ieso"
     source_dataset_slug: str = "hourly_ontario_market_demand"
     geography_bhalo_id: str = "bhalo:geo:ca:on"
+
+    @field_validator("database_url", "test_database_url", mode="before")
+    @classmethod
+    def _normalize_psycopg_url(cls, value: object) -> object:
+        """Render/Vercel often inject postgresql://; SQLAlchemy needs the psycopg driver."""
+        if isinstance(value, str) and value.startswith("postgresql://"):
+            return "postgresql+psycopg://" + value.removeprefix("postgresql://")
+        return value
 
     @property
     def cors_origin_list(self) -> list[str]:

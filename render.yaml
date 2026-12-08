@@ -1,0 +1,80 @@
+# Ask Bhalo — Render Blueprint
+# https://render.com/docs/blueprint-spec
+#
+# Env var NAMES only below. Set secret values in the Render dashboard
+# (or Blueprint sync). Never commit real credentials.
+
+databases:
+  - name: askbhalo-db
+    plan: free
+    databaseName: askbhalo
+    user: askbhalo
+
+services:
+  # FastAPI commercial + internal API
+  - type: web
+    name: askbhalo-api
+    runtime: python
+    plan: free
+    branch: main
+    buildCommand: pip install .
+    startCommand: uvicorn apps.api.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.12.8"
+      - key: DATABASE_URL
+        fromDatabase:
+          name: askbhalo-db
+          property: connectionString
+      - key: RAW_STORAGE_PATH
+        value: /opt/render/project/src/storage
+      - key: RAW_STORAGE_BACKEND
+        value: filesystem
+      - key: API_HOST
+        value: "0.0.0.0"
+      - key: API_CORS_ORIGINS
+        sync: false
+      - key: DEV_API_KEY_FREE
+        sync: false
+      - key: DEV_API_KEY_PAID
+        sync: false
+      - key: DEV_API_KEY_ADMIN
+        sync: false
+      - key: ADMIN_DOCS_REQUIRE_AUTH
+        value: "true"
+      - key: LOG_LEVEL
+        value: INFO
+      - key: LOG_FORMAT
+        value: json
+      - key: DATA_PRODUCT_VERSION
+        value: "1.0.0"
+      - key: PIPELINE_VERSION
+        value: "0.1.0"
+      - key: FRESHNESS_TARGET_HOURS
+        value: "36"
+      - key: IESO_DEMAND_BASE_URL
+        value: https://reports-public.ieso.ca/public/Demand
+      - key: HTTP_TIMEOUT_SECONDS
+        value: "60"
+      - key: HTTP_USER_AGENT
+        value: AskBhalo/0.1 (data-product-platform; render)
+
+  # Next.js product UI (separate public service)
+  - type: web
+    name: askbhalo-web
+    runtime: node
+    plan: free
+    branch: main
+    rootDir: apps/web
+    buildCommand: npm install && npm run build
+    startCommand: npm run start -- --hostname 0.0.0.0 --port $PORT
+    envVars:
+      - key: NODE_VERSION
+        value: "20.18.1"
+      - key: NEXT_PUBLIC_API_URL
+        sync: false
+      - key: ASKBHALO_ADMIN_API_KEY
+        sync: false
+      - key: ASK_BHALO_DEV_ROLE
+        sync: false
