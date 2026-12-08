@@ -1,8 +1,22 @@
 import { ApiRequestError } from "@/lib/api-error";
 
-const API_BASE = process.env.NEXT_PUBLIC_API_URL || "http://localhost:8000";
 export const ADMIN_COOKIE = "askbhalo_admin_key";
 export const CUSTOMER_COOKIE = "askbhalo_customer_key";
+
+/**
+ * Resolve the FastAPI base URL.
+ * - Server (RSC / route handlers): Vercel binding ASKBHALO_API_URL, then NEXT_PUBLIC_API_URL, else localhost.
+ * - Browser: NEXT_PUBLIC_API_URL, else same-origin (public /api and /internal rewrites).
+ * Do not set ASKBHALO_API_URL yourself on Vercel; the service binding injects it.
+ */
+export function resolveApiBase(): string {
+  const binding = process.env.ASKBHALO_API_URL;
+  const publicUrl = process.env.NEXT_PUBLIC_API_URL;
+  if (typeof window === "undefined") {
+    return (binding || publicUrl || "http://localhost:8000").replace(/\/$/, "");
+  }
+  return (publicUrl || "").replace(/\/$/, "");
+}
 
 export function isLocalDevAdmin(): boolean {
   return process.env.NODE_ENV !== "production" && process.env.ASK_BHALO_DEV_ROLE === "ADMIN";
@@ -14,7 +28,7 @@ export function frontendRuntime() {
     frontend_mode: process.env.NODE_ENV || "development",
     frontend_build_id: process.env.NEXT_PUBLIC_BUILD_ID || "local-dev",
     frontend_build_timestamp: process.env.NEXT_PUBLIC_BUILD_TIME || "dev-server",
-    api_base_url: API_BASE,
+    api_base_url: resolveApiBase() || "(same-origin)",
     local_dev_admin: isLocalDevAdmin(),
   };
 }
@@ -24,7 +38,7 @@ export async function apiGet<T>(path: string, apiKey?: string): Promise<T> {
   if (apiKey) headers["X-API-Key"] = apiKey;
   let response: Response;
   try {
-    response = await fetch(`${API_BASE}${path}`, { cache: "no-store", headers });
+    response = await fetch(`${resolveApiBase()}${path}`, { cache: "no-store", headers });
   } catch (exc) {
     throw new ApiRequestError(path, null, exc instanceof Error ? exc.message : "Network error");
   }
@@ -43,7 +57,7 @@ export async function adminApiGet<T>(path: string): Promise<T> {
 }
 
 export function apiUrl(path: string): string {
-  return `${API_BASE}${path}`;
+  return `${resolveApiBase()}${path}`;
 }
 
 export type ProductSummary = {

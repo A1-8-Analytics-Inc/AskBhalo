@@ -36,6 +36,9 @@ dev = [
 [project.scripts]
 askbhalo = "data_platform.cli:app"
 
+[tool.vercel]
+entrypoint = "apps.api.main:app"
+
 [tool.setuptools.packages.find]
 where = ["."]
 include = ["data_platform*", "apps*"]

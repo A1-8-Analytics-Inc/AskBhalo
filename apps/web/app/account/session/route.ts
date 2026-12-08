@@ -1,8 +1,6 @@
 import { cookies } from "next/headers";
 import { NextResponse } from "next/server";
-import { ADMIN_COOKIE, CUSTOMER_COOKIE } from "@/lib/api";
-
-const API_BASE = process.env.NEXT_PUBLIC_API_URL || "http://localhost:8000";
+import { ADMIN_COOKIE, CUSTOMER_COOKIE, resolveApiBase } from "@/lib/api";
 
 export async function POST(request: Request) {
   const body = await request.json().catch(() => ({}));
@@ -10,7 +8,8 @@ export async function POST(request: Request) {
   if (!apiKey) {
     return NextResponse.json({ error: "API key is required." }, { status: 400 });
   }
-  const adminCheck = await fetch(`${API_BASE}/internal/v1/admin/overview`, {
+  const apiBase = resolveApiBase();
+  const adminCheck = await fetch(`${apiBase}/internal/v1/admin/overview`, {
     headers: { "X-API-Key": apiKey },
     cache: "no-store",
   });
@@ -25,7 +24,7 @@ export async function POST(request: Request) {
     return NextResponse.json({ role: "admin" });
   }
   const product = await fetch(
-    `${API_BASE}/api/v1/products/energy.ontario.electricity_demand/data?limit=1`,
+    `${apiBase}/api/v1/products/energy.ontario.electricity_demand/data?limit=1`,
     { headers: { "X-API-Key": apiKey }, cache: "no-store" }
   );
   if (product.ok) {

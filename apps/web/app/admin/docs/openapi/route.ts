@@ -1,15 +1,13 @@
 import { cookies } from "next/headers";
 import { NextResponse } from "next/server";
-import { ADMIN_COOKIE } from "@/lib/api";
-
-const API_BASE = process.env.NEXT_PUBLIC_API_URL || "http://localhost:8000";
+import { ADMIN_COOKIE, resolveApiBase } from "@/lib/api";
 
 export async function GET() {
   const key = cookies().get(ADMIN_COOKIE)?.value;
   if (!key) {
     return NextResponse.json({ error: "Administrator authentication required." }, { status: 401 });
   }
-  const upstream = await fetch(`${API_BASE}/admin/openapi.json`, {
+  const upstream = await fetch(`${resolveApiBase()}/admin/openapi.json`, {
     headers: { "X-API-Key": key },
     cache: "no-store",
   });
